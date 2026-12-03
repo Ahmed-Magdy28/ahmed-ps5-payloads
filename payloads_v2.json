@@ -300,6 +300,19 @@
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
+      "id": "hyperhen",
+      "name": "HyperHEN",
+      "filename": "HyperHEN_HYPERHEN_V0_9_5.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/HyperHEN_HYPERHEN_V0_9_5.elf",
+      "source": "https://github.com/Michele-M-Media/HYPERHEN/releases",
+      "source_direct": "https://github.com/Michele-M-Media/HYPERHEN/releases/download/HYPERHEN_V0_9_5/HyperHEN-v0.9.5.elf",
+      "description": "All-in-one modular HEN and Toolbox payload for jailbroken PS5 consoles",
+      "last_update": "2026-11-03",
+      "version": "HYPERHEN_V0_9_5",
+      "category": "System & Jailbreak",
+      "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e"
+    },
+    {
       "id": "ps5-smbd",
       "name": "ps5-smbd",
       "filename": "ps5-smbd_v0.3.0.elf",
