@@ -894,5 +894,9 @@
   "onionHEN_v0.9.0.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-03"
+  },
+  "kstuff-ng_v1.02.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-03"
   }
 }

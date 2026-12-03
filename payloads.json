@@ -40,15 +40,15 @@
   },
   {
     "name": "kstuff-ng",
-    "filename": "kstuff-ng_v1.02.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-ng_v1.02.elf",
+    "filename": "kstuff-ng_v1.03.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-ng_v1.03.elf",
     "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
     "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
-    "last_update": "2026-12-02",
-    "version": "v1.02",
+    "last_update": "2026-12-03",
+    "version": "v1.03",
     "category": "System & Jailbreak",
-    "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
+    "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701",
     "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
   },
   {
