@@ -83,17 +83,17 @@ def _parse_version(version_str):
     if not version_str:
         return None
     s = str(version_str).strip()
-    # Handle prefixed tags like "HYPERHEN_V0_9_5" or "v1.2.3"
-    prefix_match = re.match(r"^[A-Za-z][A-Za-z0-9_-]*?[_-][vV](?=\d)", s)
+    # Handle prefixed tags like "HYPERHEN_V0_9_5", "vk-285-355", or "v1.2.3"
+    prefix_match = re.match(r"^[A-Za-z][A-Za-z0-9_-]*?[_-][vV]?(?=\d)", s)
     if prefix_match:
         s = s[prefix_match.end():]
     elif re.match(r"^[vV]\d", s):
         s = s[1:]
-    match = re.match(r"^(\d+(?:[._]\d+)*)(.*)$", s)
+    match = re.match(r"^(\d+(?:[._-]\d+)*)(.*)$", s)
     if not match:
         return None
 
-    core = tuple(int(part) for part in re.split(r"[._]", match.group(1)))
+    core = tuple(int(part) for part in re.split(r"[._-]", match.group(1)))
     rest = match.group(2).strip().lstrip("-_.")
     if not rest:
         return core, 0, ()

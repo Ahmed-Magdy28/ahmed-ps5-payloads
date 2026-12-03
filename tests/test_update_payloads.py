@@ -43,6 +43,7 @@ class UpdatePayloadsTests(unittest.TestCase):
         self.assertTrue(update_payloads.is_newer_version("38108724867", "38108724868"))
         self.assertTrue(update_payloads.is_newer_version("HYPERHEN_V0_9_5", "HYPERHEN_V0_9_6"))
         self.assertTrue(update_payloads.is_newer_version("HYPERHEN_V0_9_5", "HYPERHEN_V1_0_0"))
+        self.assertTrue(update_payloads.is_newer_version("vk-285-355", "vk-286-356"))
 
         self.assertFalse(update_payloads.is_newer_version("v13.0.20", "v13.0.20"))
         self.assertFalse(update_payloads.is_newer_version("v13.0.20", "v13.0.19"))
@@ -50,6 +51,7 @@ class UpdatePayloadsTests(unittest.TestCase):
         self.assertFalse(update_payloads.is_newer_version("2.5", "2.5B"))
         self.assertFalse(update_payloads.is_newer_version("HYPERHEN_V0_9_5", "HYPERHEN_V0_9_5"))
         self.assertFalse(update_payloads.is_newer_version("HYPERHEN_V0_9_5", "HYPERHEN_V0_9_4"))
+        self.assertFalse(update_payloads.is_newer_version("vk-285-355", "vk-285-354"))
 
     def test_select_release_asset(self):
         item = {

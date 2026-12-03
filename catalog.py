@@ -112,9 +112,17 @@ def legacy_entry(entry):
 
 def save_catalog(payloads):
     ensure_ids(payloads)
+    catalog_name = 'PS5 Payloads'
+    if CATALOG_V2.exists():
+        try:
+            existing = json.loads(CATALOG_V2.read_text(encoding='utf-8'))
+            if isinstance(existing, dict) and existing.get('name'):
+                catalog_name = existing['name']
+        except Exception:
+            pass
     atomic_json(CATALOG, [legacy_entry(p) for p in payloads])
     atomic_json(CATALOG_V2, {
-        'name': 'PS5 Payloads',
+        'name': catalog_name,
         'icons_url': 'icons.json',
         'payloads': [{'id': p['id'], **{k: v for k, v in p.items() if k != 'id'}} for p in payloads],
     })

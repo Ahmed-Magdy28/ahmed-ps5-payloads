@@ -45,6 +45,36 @@
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
+      "id": "ps5-mvfg-base",
+      "name": "ps5-mvfg (PS5)",
+      "filename": "ps5-mvfg-base_v0.8.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-mvfg-base_v0.8.elf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-baseps5.elf",
+      "asset_pattern": "^auto-baseps5\\.elf$",
+      "description": "Auto-launcher frame generation for Base PS5 (MOTION/LSFG/FSR3, 30 to 60 fps)",
+      "last_update": "2026-12-02",
+      "version": "v0.8",
+      "category": "Games",
+      "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
+      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
+    },
+    {
+      "id": "ps5-mvfg-pro",
+      "name": "ps5-mvfg (PS5 Pro)",
+      "filename": "ps5-mvfg-pro_v0.8.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-mvfg-pro_v0.8.elf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-mvfg120.elf",
+      "asset_pattern": "^auto-mvfg120\\.elf$",
+      "description": "Auto-launcher frame generation for PS5 Pro (MOTION/LSFG/FSR3, 40 to 120 fps / 30 to 60 fps)",
+      "last_update": "2026-12-02",
+      "version": "v0.8",
+      "category": "Games",
+      "checksum": "0e11382f54fe54ef715c71aff9113c8cc4cc601d9c8a5240fa45304d3ce5933f",
+      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
+    },
+    {
       "id": "pldmgr",
       "name": "pldmgr",
       "filename": "pldmgr_v0.6.5.elf",
@@ -99,6 +129,21 @@
       "category": "Monitoring & Debugging",
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
+    },
+    {
+      "id": "ps5sx2",
+      "name": "PS5SX2-Installer",
+      "filename": "PS5SX2-Installer_vk-285-355.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PS5SX2-Installer_vk-285-355.elf",
+      "source": "https://github.com/Swordpdf/PS5SX2/releases",
+      "source_direct": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2Installer.elf",
+      "asset_pattern": "^PS5SX2Installer\\.elf$",
+      "description": "Installs PS5SX2, a native PlayStation 2 (PCSX2) emulator port for jailbroken PS5s",
+      "last_update": "2026-11-29",
+      "version": "vk-285-355",
+      "category": "Games",
+      "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
+      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
       "id": "zftpd",
@@ -310,7 +355,8 @@
       "last_update": "2026-11-03",
       "version": "HYPERHEN_V0_9_5",
       "category": "System & Jailbreak",
-      "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e"
+      "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
+      "icon_key": "7166da45f1e9882d026491662ea955b20bc9f4bcbf953667fc1c3a92d980bd8c"
     },
     {
       "id": "ps5-smbd",
