@@ -211,7 +211,7 @@
   {
     "name": "LiveShell",
     "filename": "LiveShell_v1.7.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/LiveShell_v1.7.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/LiveShell_v1.7.0.elf",
     "source": "https://github.com/ZiZc3/LiveShell/releases",
     "source_direct": "https://github.com/ZiZc3/LiveShell/releases/download/v1.7.0/liveshell.elf",
     "description": "Animated backgrounds for PS5 home screen.",
@@ -224,7 +224,7 @@
   {
     "name": "ps5-web-browser-fullscreen",
     "filename": "ps5-web-browser-fullscreen_v0.1b.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-browser-fullscreen_v0.1b.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-web-browser-fullscreen_v0.1b.elf",
     "source": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases",
     "source_direct": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-fullscreen-v0.1b.elf",
     "asset_pattern": "fullscreen",
@@ -238,7 +238,7 @@
   {
     "name": "ftpsrv",
     "filename": "ftpsrv_v0.22.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ftpsrv_v0.22.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ftpsrv_v0.22.elf",
     "source": "https://github.com/ps5-payload-dev/ftpsrv/releases",
     "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
     "description": "A simple FTP server that accepts connections on port 2121",
@@ -251,7 +251,7 @@
   {
     "name": "ShadowMountPlus",
     "filename": "ShadowMountPlus_1.7beta12.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta12.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ShadowMountPlus_1.7beta12.elf",
     "source": "https://github.com/drakmor/ShadowMountPlus/releases",
     "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip",
     "extract_file": "shadowmountplus.elf",
@@ -265,7 +265,7 @@
   {
     "name": "CheatRunner",
     "filename": "CheatRunner_v0.18.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/CheatRunner_v0.18.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/CheatRunner_v0.18.1.elf",
     "source": "https://github.com/notmaj0r/CheatRunner/releases",
     "source_direct": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
     "description": "Web-based game cheat trainer",
@@ -278,7 +278,7 @@
   {
     "name": "ps5-smbd",
     "filename": "ps5-smbd_v0.3.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-smbd_v0.3.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-smbd_v0.3.0.elf",
     "source": "https://github.com/Marice/ps5-smbd/releases",
     "source_direct": "https://github.com/Marice/ps5-smbd/releases/download/v0.3.0/ps5-smbd.elf",
     "description": "SMB (Windows file sharing) server for /data and /mnt; login ps5/ps5",
@@ -291,7 +291,7 @@
   {
     "name": "WelcomeHubActivator",
     "filename": "WelcomeHubActivator_v1.2.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/WelcomeHubActivator_v1.2.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/WelcomeHubActivator_v1.2.0.elf",
     "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
     "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
     "description": "A PS5 ELF payload that enables the Welcome Hub.",
@@ -304,7 +304,7 @@
   {
     "name": "ps5-homeassistant",
     "filename": "ps5-homeassistant_v0.3.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-homeassistant_v0.3.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-homeassistant_v0.3.0.elf",
     "source": "https://github.com/Marice/ps5-homeassistant/releases",
     "source_direct": "https://github.com/Marice/ps5-homeassistant/releases/download/v0.3.0/ps5-homeassistant.elf",
     "description": "Makes your PS5 a Home Assistant device over MQTT: sensors, notifications, controls",
@@ -317,7 +317,7 @@
   {
     "name": "ps5-exporter",
     "filename": "ps5-exporter_v0.3.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-exporter_v0.3.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-exporter_v0.3.1.elf",
     "source": "https://github.com/Marice/ps5-exporter/releases",
     "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf",
     "description": "Prometheus exporter for a jailbroken PS5",
@@ -330,7 +330,7 @@
   {
     "name": "onionHEN",
     "filename": "onionHEN_v0.9.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v0.9.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v0.9.0.elf",
     "source": "https://github.com/aydencharles/onionHEN/releases",
     "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v0.9.0/OnionHEN.elf",
     "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
@@ -343,7 +343,7 @@
   {
     "name": "ps-patch-system",
     "filename": "ps-patch-system_38108724867.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps-patch-system_38108724867.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps-patch-system_38108724867.elf",
     "source": "https://github.com/illusionyy/ps-patch-system/releases",
     "source_direct": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
     "description": "App patching system",
@@ -356,7 +356,7 @@
   {
     "name": "PKG-Manager",
     "filename": "PKG-Manager_v1.5.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PKG-Manager_v1.5.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PKG-Manager_v1.5.1.elf",
     "source": "https://github.com/itsPLK/ps5-pkg-manager/releases",
     "source_direct": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.1/pkg-manager_v1.5.1.elf",
     "description": "Browse and install PKGs from USB, disc, or SMB shares directly on your PS5",
@@ -369,7 +369,7 @@
   {
     "name": "ps5-app-dumper",
     "filename": "ps5-app-dumper_v2.10.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-app-dumper_v2.10.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-app-dumper_v2.10.elf",
     "source": "https://github.com/EchoStretch/ps5-app-dumper/releases",
     "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10/ps5-app-dumper_v2.10.elf",
     "description": "A small utility to dump PS5 application files from the console's pfsmnt to a connected USB storage device.",
@@ -382,7 +382,7 @@
   {
     "name": "kstuff-lite",
     "filename": "kstuff-lite_v1.11.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-lite_v1.11.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-lite_v1.11.elf",
     "source": "https://github.com/EchoStretch/kstuff-lite/releases",
     "source_direct": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf",
     "description": "Lite version of kstuff",
@@ -395,7 +395,7 @@
   {
     "name": "ftpsrv-drakmor",
     "filename": "ftpsrv-drakmor_1.16-ng-stable.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ftpsrv-drakmor_1.16-ng-stable.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ftpsrv-drakmor_1.16-ng-stable.elf",
     "source": "https://github.com/drakmor/ftpsrv/releases",
     "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
     "description": "drakmor's fork of ftpsrv",
@@ -408,7 +408,7 @@
   {
     "name": "ps5-linux-loader",
     "filename": "ps5-linux-loader_v2.5.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-linux-loader_v2.5.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-linux-loader_v2.5.elf",
     "source": "https://github.com/ps5-linux/ps5-linux-loader/releases",
     "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
     "description": "Linux payload implementing HV exploits to run a custom bootloader",
@@ -421,7 +421,7 @@
   {
     "name": "ps5-date-time-sync",
     "filename": "ps5-date-time-sync_v1.0.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-date-time-sync_v1.0.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-date-time-sync_v1.0.0.elf",
     "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
     "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
     "description": "Automatically restores the system date and time using public NTP servers",
@@ -434,7 +434,7 @@
   {
     "name": "BFpilot",
     "filename": "BFpilot_v0.4.4.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/BFpilot_v0.4.4.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/BFpilot_v0.4.4.elf",
     "source": "https://github.com/ItsBlurf/BFpilot/releases",
     "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.4/bfpilot.elf",
     "description": "Lightweight PS5 file manager, browser based",
@@ -447,20 +447,20 @@
   {
     "name": "nanoDNS",
     "filename": "nanoDNS_0.4.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nanoDNS_0.4.elf",
     "source": "https://github.com/drakmor/nanoDNS/releases",
     "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
     "description": "Local DNS proxy server",
     "last_update": "2026-08-04",
     "version": "0.4",
     "category": "Networking & Servers",
-    "checksum": "dcb845f3570771275b22b37534bf924a7f8ae219fb91ef00c6bccab85d1c2420",
+    "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
     "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
   },
   {
     "name": "websrv",
     "filename": "websrv_v0.34.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/websrv_v0.34.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/websrv_v0.34.elf",
     "source": "https://github.com/ps5-payload-dev/websrv/releases",
     "source_direct": "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/websrv-ps5.elf",
     "description": "A simple web server that accepts connections on port 8080",
@@ -473,7 +473,7 @@
   {
     "name": "shsrv",
     "filename": "shsrv_v0.20.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/shsrv_v0.20.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/shsrv_v0.20.elf",
     "source": "https://github.com/ps5-payload-dev/shsrv/releases",
     "source_direct": "https://github.com/ps5-payload-dev/shsrv/releases/download/v0.20/shsrv-ps5.elf",
     "description": "A simple telnet-like shell server for jailbroken PS5s that accepts connections on port 2323",
@@ -486,7 +486,7 @@
   {
     "name": "klogsrv",
     "filename": "klogsrv_v0.9.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/klogsrv_v0.9.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/klogsrv_v0.9.elf",
     "source": "https://github.com/ps5-payload-dev/klogsrv/releases",
     "source_direct": "https://github.com/ps5-payload-dev/klogsrv/releases/download/v0.9/klogsrv-ps5.elf",
     "description": "A simple socket server that redirects /dev/klog to sockets connected on port 3232",
@@ -499,7 +499,7 @@
   {
     "name": "Lapy-JB-Daemon",
     "filename": "Lapy-JB-Daemon_v1.2.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/Lapy-JB-Daemon_v1.2.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/Lapy-JB-Daemon_v1.2.elf",
     "source": "https://github.com/itsPLK/PS5-Lapy-JB-Daemon/releases",
     "source_direct": "https://github.com/itsPLK/PS5-Lapy-JB-Daemon/releases/download/v1.2/lapy_jb_daemon-v1.2.elf",
     "description": "Standalone homebrew jailbreak daemon for PS5. Mimics etaHEN's jailbreak-on-demand API.",
@@ -511,7 +511,7 @@
   {
     "name": "BackPork",
     "filename": "BackPork_0.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/BackPork_0.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/BackPork_0.1.elf",
     "source": "https://github.com/BestPig/BackPork/releases",
     "source_direct": "https://github.com/BestPig/BackPork/releases/download/0.1/ps5-backpork.elf",
     "description": "Lets you sideload system libraries into PS5 games",
@@ -524,7 +524,7 @@
   {
     "name": "etaHEN",
     "filename": "etaHEN_2.5B.bin",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_2.5B.bin",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/etaHEN_2.5B.bin",
     "source": "https://github.com/etaHEN/etaHEN/releases",
     "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
     "description": "AIO HEN payload",
