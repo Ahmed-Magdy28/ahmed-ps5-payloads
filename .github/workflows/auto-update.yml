@@ -1,0 +1,68 @@
+name: Auto-Update PS5 Payloads
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # Every 6 hours UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-update-payloads
+  cancel-in-progress: false
+
+jobs:
+  update-payloads:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Validate JSON and Run Unit Tests
+        run: |
+          python3 -m json.tool payloads_v2.json > /dev/null
+          python3 -m json.tool payloads.json > /dev/null
+          python3 -m json.tool icons.json > /dev/null
+          python3 -m unittest discover -s tests -v
+
+      - name: Run Payloads Updater
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 update_payloads.py
+
+      - name: Create and Update payloads-mirror Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh release view payloads-mirror --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release create payloads-mirror \
+              --repo "${{ github.repository }}" \
+              --title "Payloads Mirror" \
+              --notes "Automated mirror of PS5 payloads for ${{ github.repository }}."
+          fi
+
+          if [ -d "payloads" ] && [ -n "$(ls -A payloads)" ]; then
+            echo "Uploading payloads to ${{ github.repository }} payloads-mirror release..."
+            gh release upload payloads-mirror payloads/* --clobber --repo "${{ github.repository }}"
+          else
+            echo "No payload binaries to upload."
+          fi
+
+      - name: Commit and Push Updated Metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add payloads.json payloads_v2.json icons.json README.md download_stats.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-update payloads metadata"
+            git push
+          else
+            echo "No changes to commit."
+          fi
