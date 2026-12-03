@@ -1,21 +1,34 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.0.20.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.20.elf",
+    "filename": "ps5upload_v13.0.22.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.0.22.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.20/ps5upload-13.0.20.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/ps5upload-13.0.22.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-02",
-    "version": "v13.0.20",
+    "last_update": "2026-12-03",
+    "version": "v13.0.22",
     "category": "Networking & Servers",
-    "checksum": "17f5f2f439c4590dc16b28c51341f553c98e281dfb4afedbc4fea383b9279b1f",
+    "checksum": "834b5c2d94eca9d38857a42d5d869de43b77f940e3672df3e2846af3f9642e99",
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+  },
+  {
+    "name": "ps5-disk-space-analyzer",
+    "filename": "ps5-disk-space-analyzer_v1.6.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.1.elf",
+    "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
+    "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.1/disk-space-analyzer-v1.6.1.elf",
+    "description": "Storage usage by folder, game and file; delete, move, export report",
+    "last_update": "2026-12-03",
+    "version": "v1.6.1",
+    "category": "Files & Saves",
+    "checksum": "08ca66537d11b4141693eb94cd131f5f3b11df11fd22052126ca51e2a6591865",
+    "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
   },
   {
     "name": "kstuff-ng",
     "filename": "kstuff-ng_v1.02.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.02.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-ng_v1.02.elf",
     "source": "https://github.com/EchoStretch/kstuff-ng/releases",
     "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
     "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
@@ -26,22 +39,9 @@
     "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
   },
   {
-    "name": "ps5-disk-space-analyzer",
-    "filename": "ps5-disk-space-analyzer_v1.5.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.5.0.elf",
-    "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-    "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.0/disk-space-analyzer-v1.5.0.elf",
-    "description": "Storage usage by folder, game and file; delete, move, export report",
-    "last_update": "2026-12-02",
-    "version": "v1.5.0",
-    "category": "Files & Saves",
-    "checksum": "598f4c36eba6e45340aca3f4e86be3874f40b8c79a2452946ee85b3e476c295b",
-    "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
-  },
-  {
     "name": "pldmgr",
     "filename": "pldmgr_v0.6.5.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.5.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/pldmgr_v0.6.5.elf",
     "source": "https://github.com/itsPLK/pldmgr/releases",
     "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
     "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
@@ -54,7 +54,7 @@
   {
     "name": "ps5-dump-forge",
     "filename": "ps5-dump-forge_v0.6.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.6.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.6.1.elf",
     "source": "https://github.com/quer3q/ps5-dump-forge/releases",
     "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
     "description": "A toolkit for working with PS5 game dumps",
@@ -67,7 +67,7 @@
   {
     "name": "PS5Save",
     "filename": "PS5Save_v4.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PS5Save_v4.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PS5Save_v4.elf",
     "source": "https://github.com/heni0xyz/PS5Save/releases",
     "source_direct": "https://github.com/heni0xyz/PS5Save/releases/download/v4/backup.elf",
     "description": "USB save backup utility for jailbroken PS5’s",
@@ -80,7 +80,7 @@
   {
     "name": "ps5debug-NG",
     "filename": "ps5debug-NG_1.3.3.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.3.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5debug-NG_1.3.3.elf",
     "source": "https://github.com/Pharaoh2k/ps5debug-NG/releases",
     "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
     "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore.",
@@ -93,7 +93,7 @@
   {
     "name": "zftpd",
     "filename": "zftpd_v1.7.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.7.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/zftpd_v1.7.1.elf",
     "source": "https://github.com/seregonwar/zftpd/releases",
     "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf",
     "asset_pattern": "zhttp",
@@ -107,7 +107,7 @@
   {
     "name": "ps5-web-file-manager",
     "filename": "ps5-web-file-manager_v1.15.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.15.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-web-file-manager_v1.15.elf",
     "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
     "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
     "description": "A file manager for PS5 with a web UI",
@@ -120,7 +120,7 @@
   {
     "name": "PrefBar",
     "filename": "PrefBar_v0.3.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.3.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PrefBar_v0.3.1.elf",
     "source": "https://github.com/X1NONs/PrefBar/releases",
     "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
     "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
@@ -133,7 +133,7 @@
   {
     "name": "WebKit-Autoloader-Installer",
     "filename": "WebKit-Autoloader-Installer_v0.8.4.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.8.4.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.8.4.elf",
     "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
     "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
     "description": "Installs WebKit Autoloader on homescreen (FW 7.00-13.60)",
@@ -159,7 +159,7 @@
   {
     "name": "elfldr",
     "filename": "elfldr_v0.28.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/elfldr_v0.28.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/elfldr_v0.28.elf",
     "source": "https://github.com/ps5-payload-dev/elfldr/releases",
     "source_direct": "https://github.com/ps5-payload-dev/elfldr/releases/download/v0.28/elfldr-ps5.elf",
     "description": "An ELF loader for jailbroken PS5s that accepts payloads on port 9021",
@@ -172,7 +172,7 @@
   {
     "name": "NeoEnabler",
     "filename": "NeoEnabler_0.7.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_0.7.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/NeoEnabler_0.7.0.elf",
     "source": "https://github.com/gasb07/NeoEnabler/releases",
     "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/0.7.0/neo-manager.elf",
     "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
@@ -185,7 +185,7 @@
   {
     "name": "orbit-play-ps5",
     "filename": "orbit-play-ps5_v0.8.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/orbit-play-ps5_v0.8.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/orbit-play-ps5_v0.8.1.elf",
     "source": "https://github.com/saawant12/orbit-play-ps5/releases",
     "source_direct": "https://github.com/saawant12/orbit-play-ps5/releases/download/v0.8.1/orbit-play-0.8.1-ps5.elf",
     "description": "Remote Play helper for jailbroken PS5s (requires PC app)",
@@ -198,7 +198,7 @@
   {
     "name": "ps4mount",
     "filename": "ps4mount_v0.8.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps4mount_v0.8.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps4mount_v0.8.0.elf",
     "source": "https://github.com/gasb07/ps4mount/releases",
     "source_direct": "https://github.com/gasb07/ps4mount/releases/download/v0.8.0/ps4mount.elf",
     "description": "Play PS4 fake PKGs on a jailbroken PS5 straight from a USB drive, without installing them.",
