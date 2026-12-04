@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.0` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-04` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.0.elf) |
+| **ps5upload** | `v13.1.2` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-04` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.2.elf) |
 | **Disk Space Analyzer** | `v1.6.2` | Storage usage by folder, game and file; delete, move, export report | `2026-12-04` | [Source](https://github.com/igorwojda/ps5-disk-space-analyzer/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.2.elf) |
 | **onionHEN** | `v1.0.0-beta2` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-03` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta2.elf) |
 | **kstuff-ng** | `v1.03` | Next-generation kstuff with FPKG support (FW 1.00-13.60) | `2026-12-03` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-ng_v1.03.elf) |
