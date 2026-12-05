@@ -910,5 +910,21 @@
   "ps5upload_v13.1.0.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-04"
+  },
+  "kstuff-ng_v1.03.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-05"
+  },
+  "pldmgr_v0.6.5.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-05"
+  },
+  "ps5-mvfg-pro_v0.8.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-05"
+  },
+  "ps5upload_v13.1.2.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-05"
   }
 }
