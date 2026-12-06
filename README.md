@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.7` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-05` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.7.elf) |
+| **ps5upload** | `v13.1.8` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-06` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.8.elf) |
 | **pldmgr** | `v0.6.6` | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-12-05` | [Source](https://github.com/itsPLK/pldmgr/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/pldmgr_v0.6.6.elf) |
 | **ps5-dump-forge** | `v0.6.2` | A toolkit for working with PS5 game dumps | `2026-12-05` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.6.2.elf) |
 | **Disk Space Analyzer** | `v1.6.2` | Storage usage by folder, game and file; delete, move, export report | `2026-12-04` | [Source](https://github.com/igorwojda/ps5-disk-space-analyzer/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.2.elf) |
