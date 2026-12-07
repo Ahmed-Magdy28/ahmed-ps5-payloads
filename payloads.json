@@ -1,15 +1,15 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.11.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.11.elf",
+    "filename": "ps5upload_v13.1.13.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.13.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/ps5upload-13.1.11.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/ps5upload-13.1.13.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
     "last_update": "2026-12-07",
-    "version": "v13.1.11",
+    "version": "v13.1.13",
     "category": "Networking & Servers",
-    "checksum": "b307046fce2688a8d81cf86d76e3034e421360aa706b305350103f517a5383ec",
+    "checksum": "03e8486fa9b3ad736d1553d0b5393f75dca20cdf9891d386fee8e773d7021e81",
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
   },
   {
@@ -24,6 +24,19 @@
     "category": "System & Jailbreak",
     "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
     "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+  },
+  {
+    "name": "WebKit-Autoloader-Installer",
+    "filename": "WebKit-Autoloader-Installer_v0.9.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.9.0.elf",
+    "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
+    "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+    "description": "Installs WebKit Autoloader on homescreen (FW 7.00-13.60)",
+    "last_update": "2026-12-07",
+    "version": "v0.9.0",
+    "category": "Loaders",
+    "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
+    "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
   },
   {
     "name": "wfm-7zip-helper",
@@ -197,19 +210,6 @@
     "category": "Monitoring & Debugging",
     "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
     "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
-  },
-  {
-    "name": "WebKit-Autoloader-Installer",
-    "filename": "WebKit-Autoloader-Installer_v0.8.4.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.8.4.elf",
-    "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
-    "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
-    "description": "Installs WebKit Autoloader on homescreen (FW 7.00-13.60)",
-    "last_update": "2026-11-23",
-    "version": "v0.8.4",
-    "category": "Loaders",
-    "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
-    "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
   },
   {
     "name": "garlic-savemgr",
