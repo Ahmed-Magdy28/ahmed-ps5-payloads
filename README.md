@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.13` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-07` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.13.elf) |
+| **ps5upload** | `v13.1.14` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-07` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.14.elf) |
 | **onionHEN** | `v1.0.0-beta3` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-07` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta3.elf) |
 | **WebKit-Autoloader-Installer** | `v0.9.0` | Installs WebKit Autoloader on homescreen (FW 7.00-13.60) | `2026-12-07` | [Source](https://github.com/itsPLK/ps5-webkit-autoloader/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.9.0.elf) |
 | **wfm-7zip-helper** | `v26.06-0` | 7zip archive extraction helper for PS5 Web File Manager | `2026-12-06` | [Source](https://github.com/owendswang/wfm-7zip-helper/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/wfm-7zip-helper_v26.06-0.elf) |
