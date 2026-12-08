@@ -974,5 +974,17 @@
   "ps5upload_v13.1.13.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-08"
+  },
+  "NeoEnabler_0.7.0.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-08"
+  },
+  "ps-patch-system_38108724867.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-08"
+  },
+  "ps5upload_v13.1.14.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-08"
   }
 }
