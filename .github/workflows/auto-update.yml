@@ -2,7 +2,7 @@ name: Auto-Update PS5 Payloads
 
 on:
   schedule:
-    - cron: '0 */6 * * *' # Every 6 hours UTC
+    - cron: '0 */4 * * *' # Every 4 hours UTC
   workflow_dispatch:
 
 permissions:
@@ -27,6 +27,7 @@ jobs:
       - name: Validate JSON and Run Unit Tests
         run: |
           python3 -m json.tool payloads_v2.json > /dev/null
+          python3 -m json.tool payloads_archive_v2.json > /dev/null
           python3 -m json.tool payloads.json > /dev/null
           python3 -m json.tool icons.json > /dev/null
           python3 -m unittest discover -s tests -v
@@ -59,7 +60,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add payloads.json payloads_v2.json icons.json README.md download_stats.json
+          git add payloads.json payloads_v2.json payloads_archive_v2.json icons.json README.md ARCHIVE.md download_stats.json
           if ! git diff --cached --quiet; then
             git commit -m "Auto-update payloads metadata"
             git push

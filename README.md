@@ -55,6 +55,10 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 | **etaHEN** | `2.5B` | AIO HEN payload | `2025-12-25` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/etaHEN_2.5B.bin) |
 <!-- PAYLOADS_END -->
 
+## Previous Versions (Archive)
+
+Up to the last 3 previous versions of each payload are retained for rollback and manual download. See [ARCHIVE.md](ARCHIVE.md), or add `https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads_archive_v2.json` as a custom source in Payload Manager (`pldmgr`).
+
 ## Support & Suggestions
 
 If you have suggestions for a new payload to be added or if there's an important issue with some payload, please report them in the [Issues section](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/issues/new).

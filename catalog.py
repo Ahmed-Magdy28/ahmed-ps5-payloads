@@ -8,6 +8,7 @@ from pathlib import Path
 
 CATALOG = Path('payloads.json')
 CATALOG_V2 = Path('payloads_v2.json')
+ARCHIVE_V2 = Path('payloads_archive_v2.json')
 ICONS = Path('icons.json')
 
 def atomic_json(path, value):
@@ -125,6 +126,31 @@ def save_catalog(payloads):
         'name': catalog_name,
         'icons_url': 'icons.json',
         'payloads': [{'id': p['id'], **{k: v for k, v in p.items() if k != 'id'}} for p in payloads],
+    })
+
+def load_archive():
+    if not ARCHIVE_V2.exists():
+        return []
+    with open(ARCHIVE_V2, 'r', encoding='utf-8') as f:
+        data = json.load(f)
+    if isinstance(data, dict):
+        return data.get('payloads', [])
+    return data
+
+def save_archive(entries):
+    ensure_ids(entries)
+    archive_name = 'Ahmed Payloads (Archive)'
+    if ARCHIVE_V2.exists():
+        try:
+            existing = json.loads(ARCHIVE_V2.read_text(encoding='utf-8'))
+            if isinstance(existing, dict) and existing.get('name'):
+                archive_name = existing['name']
+        except Exception:
+            pass
+    atomic_json(ARCHIVE_V2, {
+        'name': archive_name,
+        'icons_url': 'icons.json',
+        'payloads': [{'id': p['id'], **{k: v for k, v in p.items() if k != 'id'}} for p in entries],
     })
 
 def load_icons():

@@ -1,4 +1,11 @@
-from catalog import save_catalog, load_catalog, filename_stem
+from catalog import (
+    save_catalog,
+    load_catalog,
+    load_archive,
+    save_archive,
+    filename_stem,
+    payload_id,
+)
 import argparse
 import hashlib
 import json
@@ -13,6 +20,9 @@ from datetime import datetime, timezone
 
 JSON_FILE = "payloads.json"
 JSON_V2_FILE = "payloads_v2.json"
+ARCHIVE_V2_FILE = "payloads_archive_v2.json"
+ARCHIVE_MD_FILE = "ARCHIVE.md"
+MAX_ARCHIVE_VERSIONS = 3
 PAYLOADS_DIR = "payloads"
 DEFAULT_MIRROR_REPO = "Ahmed-Magdy28/ahmed-ps5-payloads"
 MIRROR_REPO = os.environ.get("GITHUB_REPOSITORY", DEFAULT_MIRROR_REPO) or DEFAULT_MIRROR_REPO
@@ -206,6 +216,7 @@ def calculate_checksum(filepath):
 def reorder_item(item):
     order = [
         "id",
+        "payload_id",
         "name",
         "filename",
         "url",
@@ -394,6 +405,107 @@ If you have suggestions for a new payload to be added or if there's an important
                 f.write(new_content)
 
 
+def build_archive_entry(item):
+    filename = item.get("filename")
+    version = item.get("version")
+    if not filename or not version:
+        return None
+    base_id = item.get("id") or payload_id(item.get("name", ""))
+    base_name = item.get("name") or base_id
+    archived = {
+        "id": payload_id(f"{base_id}-{version}"),
+        "payload_id": base_id,
+        "name": f"{base_name} ({version})",
+        "filename": filename,
+        "url": f"{BASE_URL}/{filename}",
+        "source": item.get("source", ""),
+        "source_direct": item.get("source_direct", ""),
+        "description": item.get("description", ""),
+        "last_update": item.get("last_update", ""),
+        "version": version,
+        "category": item.get("category", "Uncategorized"),
+        "checksum": item.get("checksum", ""),
+    }
+    if item.get("icon_key"):
+        archived["icon_key"] = item["icon_key"]
+    return reorder_item(archived)
+
+
+def trim_archive(archive, active_filenames, max_per_payload=MAX_ARCHIVE_VERSIONS):
+    counts = {}
+    seen_ids = set()
+    seen_files = set()
+    trimmed = []
+    for entry in archive:
+        filename = entry.get("filename")
+        entry_id = entry.get("id")
+        if not filename or filename in active_filenames or filename in seen_files:
+            continue
+        if entry_id and entry_id in seen_ids:
+            continue
+        group_key = entry.get("payload_id") or filename_stem(entry)
+        count = counts.get(group_key, 0)
+        if count >= max_per_payload:
+            continue
+        counts[group_key] = count + 1
+        seen_files.add(filename)
+        if entry_id:
+            seen_ids.add(entry_id)
+        trimmed.append(reorder_item(entry))
+    trimmed.sort(key=lambda x: x.get("last_update", ""), reverse=True)
+    return trimmed
+
+
+def update_archive_md(archive=None):
+    if archive is None:
+        archive = load_archive()
+
+    raw_url = f"https://raw.githubusercontent.com/{MIRROR_REPO}/main/{ARCHIVE_V2_FILE}"
+    lines = [
+        "# PS5 Payloads Archive (Previous Versions)",
+        "",
+        f"This archive keeps up to the last **{MAX_ARCHIVE_VERSIONS}** previous versions of each payload for easy rollback or manual download.",
+        "",
+        "## Use in Payload Manager (`pldmgr`)",
+        "",
+        "In **Payload Manager → Settings → Manage Sources**, add this custom repository URL:",
+        "",
+        "```text",
+        raw_url,
+        "```",
+        "",
+        "## Archived Payloads",
+        "",
+    ]
+
+    if archive:
+        lines.append("| Payload | Version | Released | Category | Source | Download |")
+        lines.append("| --- | --- | --- | --- | --- | --- |")
+        for item in archive:
+            name = item.get("name", "Unknown")
+            version = item.get("version", "Unknown")
+            last_update = item.get("last_update", "Unknown")
+            category = item.get("category", "")
+            source = item.get("source", "#")
+            url = item.get("url", "#")
+            lines.append(
+                f"| **{name}** | `{version}` | `{last_update}` | {category} | [Source]({source}) | [Download]({url}) |"
+            )
+    else:
+        lines.append("_No previous versions archived yet. Previous versions will appear here automatically as payloads update._")
+
+    new_content = "\n".join(lines) + "\n"
+    existing = None
+    if os.path.exists(ARCHIVE_MD_FILE):
+        with open(ARCHIVE_MD_FILE, "r", encoding="utf-8") as f:
+            existing = f.read()
+
+    if new_content != existing:
+        print(f"Updating {ARCHIVE_MD_FILE}...")
+        with open(ARCHIVE_MD_FILE, "w", encoding="utf-8") as f:
+            f.write(new_content)
+
+
 def get_mirror_assets():
     try:
         release_info = github_api_request(f"repos/{MIRROR_OWNER}/{MIRROR_NAME}/releases/tags/{MIRROR_TAG}")
@@ -417,7 +529,10 @@ def cleanup_and_record_stats():
 
     try:
         payloads = load_catalog()
-        expected_files = {p["filename"] for p in payloads if "filename" in p}
+        archive = load_archive()
+        expected_files = {p["filename"] for p in payloads if "filename" in p} | {
+            a["filename"] for a in archive if "filename" in a
+        }
 
         release_info = github_api_request(f"repos/{MIRROR_OWNER}/{MIRROR_NAME}/releases/tags/{MIRROR_TAG}")
         if not release_info:
@@ -483,7 +598,11 @@ def update_payloads(target_name=None, dry_run=False):
         return 1
 
     payloads = load_catalog()
-    print(f"Loaded {len(payloads)} payloads from catalog (mirror target: {MIRROR_REPO}).")
+    archive = load_archive()
+    print(
+        f"Loaded {len(payloads)} payloads and {len(archive)} archived versions "
+        f"(mirror target: {MIRROR_REPO}, keeping last {MAX_ARCHIVE_VERSIONS} old versions/payload)."
+    )
     if dry_run:
         print("Running in DRY-RUN mode: no files will be downloaded or modified.")
     else:
@@ -492,6 +611,7 @@ def update_payloads(target_name=None, dry_run=False):
     mirror_assets = get_mirror_assets()
 
     updated = False
+    archive_updated = False
     checked_count = 0
     updates_found = 0
     mirror_syncs = 0
@@ -635,6 +755,13 @@ def update_payloads(target_name=None, dry_run=False):
                     print("  Skipping update due to checksum calculation failure.")
                     errors += 1
                     continue
+                if version_is_newer and item.get("filename") and item["filename"] != new_filename:
+                    if item["filename"] in mirror_assets:
+                        archived_entry = build_archive_entry(item)
+                        if archived_entry:
+                            archive.insert(0, archived_entry)
+                            archive_updated = True
+                            print(f"  Archived previous version: {item['filename']}")
                 item["name"] = final_name
                 item["version"] = new_version
                 item["filename"] = new_filename
@@ -683,6 +810,13 @@ def update_payloads(target_name=None, dry_run=False):
         update_readme()
     else:
         print(f"\nNo payload updates required; {JSON_V2_FILE} and {JSON_FILE} left unchanged.")
+
+    active_filenames = {p["filename"] for p in payloads if p.get("filename")}
+    trimmed_archive = trim_archive(archive, active_filenames, max_per_payload=MAX_ARCHIVE_VERSIONS)
+    if archive_updated or trimmed_archive != archive or not os.path.exists(ARCHIVE_V2_FILE):
+        save_archive(trimmed_archive)
+        update_archive_md(trimmed_archive)
+        print(f"Successfully updated {ARCHIVE_V2_FILE} and {ARCHIVE_MD_FILE} ({len(trimmed_archive)} archived entries).")
 
     if not target_name:
         cleanup_and_record_stats()

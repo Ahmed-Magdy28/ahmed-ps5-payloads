@@ -168,6 +168,83 @@ class UpdatePayloadsTests(unittest.TestCase):
         self.assertEqual(updated_entry["category"], "Utilities & Tools")
         self.assertEqual(updated_entry["icon_key"], "deadbeef")
 
+    def test_archive_keeps_last_three_versions_and_protects_from_cleanup(self):
+        entry = {
+            "id": "demo",
+            "name": "Demo",
+            "filename": "demo_v1.0.elf",
+            "url": f"{update_payloads.BASE_URL}/demo_v1.0.elf",
+            "source": "https://github.com/example/demo/releases",
+            "source_direct": "https://github.com/example/demo/releases/download/v1.0/demo.elf",
+            "description": "Demo payload",
+            "last_update": "2026-01-01",
+            "version": "v1.0",
+            "category": "Utilities & Tools",
+            "checksum": "a" * 64,
+            "icon_key": "deadbeef",
+        }
+        catalog.save_catalog([entry])
+        mirror_files = {"demo_v1.0.elf"}
+
+        def fake_download(url, filename):
+            os.makedirs(update_payloads.PAYLOADS_DIR, exist_ok=True)
+            Path(update_payloads.PAYLOADS_DIR, filename).write_bytes(filename.encode("utf-8"))
+            return True
+
+        # Simulate 4 consecutive upgrades: v1.0 -> v1.1 -> v1.2 -> v1.3 -> v1.4
+        for idx, ver in enumerate(["v1.1", "v1.2", "v1.3", "v1.4"], start=2):
+            fake_release = {
+                "tag_name": ver,
+                "published_at": f"2026-01-0{idx}T00:00:00Z",
+                "assets": [
+                    {
+                        "name": "demo.elf",
+                        "browser_download_url": f"https://github.com/example/demo/releases/download/{ver}/demo.elf",
+                    }
+                ],
+            }
+            with mock.patch.object(update_payloads, "get_mirror_assets", return_value=set(mirror_files)), \
+                 mock.patch.object(update_payloads, "get_latest_release", return_value=fake_release), \
+                 mock.patch.object(update_payloads, "download_file", side_effect=fake_download), \
+                 mock.patch.object(update_payloads, "cleanup_and_record_stats"):
+                rc = update_payloads.update_payloads(dry_run=False)
+                self.assertEqual(rc, 0)
+            mirror_files.add(f"demo_{ver}.elf")
+
+        # Latest catalog has v1.4; archive retains only the last 3 previous versions (v1.3, v1.2, v1.1)
+        self.assertEqual(catalog.load_catalog()[0]["version"], "v1.4")
+        archive_doc = json.loads(Path("payloads_archive_v2.json").read_text(encoding="utf-8"))
+        self.assertEqual(archive_doc["icons_url"], "icons.json")
+        archived_versions = [p["version"] for p in archive_doc["payloads"]]
+        self.assertEqual(archived_versions, ["v1.3", "v1.2", "v1.1"])
+        self.assertTrue(all(p["icon_key"] == "deadbeef" for p in archive_doc["payloads"]))
+        self.assertTrue(Path("ARCHIVE.md").exists())
+        self.assertIn("demo_v1.3.elf", Path("ARCHIVE.md").read_text(encoding="utf-8"))
+        self.assertNotIn("demo_v1.0.elf", Path("ARCHIVE.md").read_text(encoding="utf-8"))
+
+        # Cleanup should delete ONLY demo_v1.0.elf and keep v1.4 + v1.3 + v1.2 + v1.1
+        fake_assets = [
+            {"id": 1, "name": "demo_v1.0.elf", "download_count": 10},
+            {"id": 2, "name": "demo_v1.1.elf", "download_count": 20},
+            {"id": 3, "name": "demo_v1.2.elf", "download_count": 30},
+            {"id": 4, "name": "demo_v1.3.elf", "download_count": 40},
+            {"id": 5, "name": "demo_v1.4.elf", "download_count": 50},
+        ]
+        deleted_endpoints = []
+
+        def fake_api(endpoint, method="GET"):
+            if method == "GET":
+                return {"assets": fake_assets}
+            deleted_endpoints.append((method, endpoint))
+            return None
+
+        with mock.patch.object(update_payloads, "get_github_token", return_value="fake-token"), \
+             mock.patch.object(update_payloads, "github_api_request", side_effect=fake_api):
+            update_payloads.cleanup_and_record_stats()
+
+        self.assertEqual(len(deleted_endpoints), 1)
+        self.assertTrue(deleted_endpoints[0][1].endswith("/assets/1"))
+
 
 if __name__ == "__main__":
     unittest.main()
