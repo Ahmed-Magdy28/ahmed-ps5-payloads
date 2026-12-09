@@ -39,6 +39,20 @@
     "icon_key": "ab52d7d50f08caf2a18b0e8f001aa243ca4b81930a7576183fcb40491d9dac62"
   },
   {
+    "name": "nexHEN",
+    "filename": "nexHEN_v1.00.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nexHEN_v1.00.elf",
+    "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+    "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+    "asset_pattern": "PS5\\.elf$",
+    "description": "Homebrew enabler for PS5 built from the ground up with various features",
+    "last_update": "2026-12-08",
+    "version": "v1.00",
+    "category": "System & Jailbreak",
+    "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0",
+    "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
+  },
+  {
     "name": "onionHEN",
     "filename": "onionHEN_v1.0.0-beta3.elf",
     "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta3.elf",
@@ -130,31 +144,17 @@
     "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
   },
   {
-    "name": "ps5-mvfg-pro",
-    "filename": "ps5-mvfg-pro_v0.9.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-mvfg-pro_v0.9.elf",
+    "name": "ps5-mvfg",
+    "filename": "ps5-mvfg_v0.9.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-mvfg_v0.9.elf",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
     "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
     "asset_pattern": "^auto-mvfg120\\.elf$",
-    "description": "Auto-launcher frame generation for PS5 Pro (MOTION/LSFG/FSR3, 40 to 120 fps / 30 to 60 fps)",
+    "description": "Auto-launcher frame generation for PS5 & PS5 Pro (MOTION/LSFG/FSR3, up to 120 fps)",
     "last_update": "2026-12-04",
     "version": "v0.9",
     "category": "Games",
     "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
-    "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
-  },
-  {
-    "name": "ps5-mvfg-base",
-    "filename": "ps5-mvfg-base_v0.8.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-mvfg-base_v0.8.elf",
-    "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-    "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-baseps5.elf",
-    "asset_pattern": "^auto-baseps5\\.elf$",
-    "description": "Auto-launcher frame generation for Base PS5 (MOTION/LSFG/FSR3, 30 to 60 fps)",
-    "last_update": "2026-12-02",
-    "version": "v0.8",
-    "category": "Games",
-    "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
     "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
   },
   {
