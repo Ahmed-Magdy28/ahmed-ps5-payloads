@@ -1,5 +1,66 @@
 {
   "name": "Ahmed Payloads (Archive)",
   "icons_url": "icons.json",
-  "payloads": []
+  "payloads": [
+    {
+      "id": "onionhen-v1.0.0-beta3",
+      "payload_id": "onionhen",
+      "name": "onionHEN (v1.0.0-beta3)",
+      "filename": "onionHEN_v1.0.0-beta3.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta3.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
+      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+      "last_update": "2026-12-07",
+      "version": "v1.0.0-beta3",
+      "category": "System & Jailbreak",
+      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
+      "id": "ps5-dump-forge-v0.6.2",
+      "payload_id": "ps5-dump-forge",
+      "name": "ps5-dump-forge (v0.6.2)",
+      "filename": "ps5-dump-forge_v0.6.2.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.6.2.elf",
+      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
+      "description": "A toolkit for working with PS5 game dumps",
+      "last_update": "2026-12-05",
+      "version": "v0.6.2",
+      "category": "Games",
+      "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
+      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+    },
+    {
+      "id": "ps5-web-file-manager-v1.15",
+      "payload_id": "ps5-web-file-manager",
+      "name": "ps5-web-file-manager (v1.15)",
+      "filename": "ps5-web-file-manager_v1.15.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-web-file-manager_v1.15.elf",
+      "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
+      "description": "A file manager for PS5 with a web UI",
+      "last_update": "2026-11-26",
+      "version": "v1.15",
+      "category": "Files & Saves",
+      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
+      "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
+    },
+    {
+      "id": "ps5-exporter-v0.3.1",
+      "payload_id": "ps5-exporter",
+      "name": "ps5-exporter (v0.3.1)",
+      "filename": "ps5-exporter_v0.3.1.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-exporter_v0.3.1.elf",
+      "source": "https://github.com/Marice/ps5-exporter/releases",
+      "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf",
+      "description": "Prometheus exporter for a jailbroken PS5",
+      "last_update": "2026-10-19",
+      "version": "v0.3.1",
+      "category": "Monitoring & Debugging",
+      "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
+    }
+  ]
 }

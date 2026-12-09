@@ -12,4 +12,9 @@ https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads
 
 ## Archived Payloads
 
-_No previous versions archived yet. Previous versions will appear here automatically as payloads update._
+| Payload | Version | Released | Category | Source | Download |
+| --- | --- | --- | --- | --- | --- |
+| **onionHEN (v1.0.0-beta3)** | `v1.0.0-beta3` | `2026-12-07` | System & Jailbreak | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta3.elf) |
+| **ps5-dump-forge (v0.6.2)** | `v0.6.2` | `2026-12-05` | Games | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.6.2.elf) |
+| **ps5-web-file-manager (v1.15)** | `v1.15` | `2026-11-26` | Files & Saves | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-web-file-manager_v1.15.elf) |
+| **ps5-exporter (v0.3.1)** | `v0.3.1` | `2026-10-19` | Monitoring & Debugging | [Source](https://github.com/Marice/ps5-exporter/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-exporter_v0.3.1.elf) |
