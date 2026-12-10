@@ -14,6 +14,8 @@ https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads
 
 | Payload | Version | Released | Category | Source | Download |
 | --- | --- | --- | --- | --- | --- |
+| **nexHEN (v1.00)** | `v1.00` | `2026-12-08` | System & Jailbreak | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nexHEN_v1.00.elf) |
+| **ps5upload (v13.1.20)** | `v13.1.20` | `2026-12-08` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.20.elf) |
 | **onionHEN (v1.0.0-beta3)** | `v1.0.0-beta3` | `2026-12-07` | System & Jailbreak | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta3.elf) |
 | **ps5-dump-forge (v0.6.2)** | `v0.6.2` | `2026-12-05` | Games | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.6.2.elf) |
 | **ps5-web-file-manager (v1.15)** | `v1.15` | `2026-11-26` | Files & Saves | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-web-file-manager_v1.15.elf) |

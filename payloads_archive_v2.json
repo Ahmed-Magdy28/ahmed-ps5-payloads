@@ -3,6 +3,36 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "nexhen-v1.00",
+      "payload_id": "nexhen",
+      "name": "nexHEN (v1.00)",
+      "filename": "nexHEN_v1.00.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nexHEN_v1.00.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "description": "Homebrew enabler for PS5 built from the ground up with various features",
+      "last_update": "2026-12-08",
+      "version": "v1.00",
+      "category": "System & Jailbreak",
+      "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0",
+      "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
+    },
+    {
+      "id": "ps5upload-v13.1.20",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v13.1.20)",
+      "filename": "ps5upload_v13.1.20.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.20.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-08",
+      "version": "v13.1.20",
+      "category": "Networking & Servers",
+      "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "onionhen-v1.0.0-beta3",
       "payload_id": "onionhen",
       "name": "onionHEN (v1.0.0-beta3)",
