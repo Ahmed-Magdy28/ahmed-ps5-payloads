@@ -3,6 +3,36 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "kraken-mount-v0.5.0",
+      "payload_id": "kraken-mount",
+      "name": "Kraken Mount (v0.5.0)",
+      "filename": "kraken-mount_v0.5.0.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.5.0.elf",
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
+      "description": "Minimalist PS5 game mounter",
+      "last_update": "2026-12-13",
+      "version": "v0.5.0",
+      "category": "Games",
+      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
+      "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
+    },
+    {
+      "id": "onionhen-v1.0.0-beta7",
+      "payload_id": "onionhen",
+      "name": "onionHEN (v1.0.0-beta7)",
+      "filename": "onionHEN_v1.0.0-beta7.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta7.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
+      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+      "last_update": "2026-12-13",
+      "version": "v1.0.0-beta7",
+      "category": "System & Jailbreak",
+      "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
       "id": "ps5upload-v13.1.36",
       "payload_id": "ps5upload",
       "name": "ps5upload (v13.1.36)",
@@ -121,21 +151,6 @@
       "category": "Games",
       "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
-    },
-    {
-      "id": "onionhen-v1.0.0-beta4",
-      "payload_id": "onionhen",
-      "name": "onionHEN (v1.0.0-beta4)",
-      "filename": "onionHEN_v1.0.0-beta4.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta4.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
-      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-      "last_update": "2026-12-09",
-      "version": "v1.0.0-beta4",
-      "category": "System & Jailbreak",
-      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
       "id": "nexhen-v1.00",
