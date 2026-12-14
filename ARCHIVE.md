@@ -14,10 +14,10 @@ https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads
 
 | Payload | Version | Released | Category | Source | Download |
 | --- | --- | --- | --- | --- | --- |
+| **ps5upload (v13.1.36)** | `v13.1.36` | `2026-12-13` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.36.elf) |
 | **ps5upload (v13.1.35)** | `v13.1.35` | `2026-12-13` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.35.elf) |
 | **ps5upload (v13.1.32)** | `v13.1.32` | `2026-12-12` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.32.elf) |
 | **onionHEN (v1.0.0-beta6)** | `v1.0.0-beta6` | `2026-12-11` | System & Jailbreak | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta6.elf) |
-| **ps5upload (v13.1.30)** | `v13.1.30` | `2026-12-11` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.30.elf) |
 | **Kraken Mount (v0.4.5)** | `v0.4.5` | `2026-12-10` | Games | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.4.5.elf) |
 | **onionHEN (v1.0.0-beta5)** | `v1.0.0-beta5` | `2026-12-10` | System & Jailbreak | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta5.elf) |
 | **nexHEN (v1.05)** | `v1.05` | `2026-12-09` | System & Jailbreak | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nexHEN_v1.05.elf) |

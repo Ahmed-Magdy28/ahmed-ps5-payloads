@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload-v13.1.36",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v13.1.36)",
+      "filename": "ps5upload_v13.1.36.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.36.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.36/ps5upload-13.1.36.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-13",
+      "version": "v13.1.36",
+      "category": "Networking & Servers",
+      "checksum": "622718cc2590118669c4d5cf73b2e352eab6b80ad20211f53519f78bfd2ecee3",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "ps5upload-v13.1.35",
       "payload_id": "ps5upload",
       "name": "ps5upload (v13.1.35)",
@@ -46,21 +61,6 @@
       "category": "System & Jailbreak",
       "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-    },
-    {
-      "id": "ps5upload-v13.1.30",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v13.1.30)",
-      "filename": "ps5upload_v13.1.30.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.30.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.30/ps5upload-13.1.30.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-11",
-      "version": "v13.1.30",
-      "category": "Networking & Servers",
-      "checksum": "5d2c72b9836bdceb65e86429e10a50d2b416b1f2d1fb65ae54cc04dd2451dc41",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "kraken-mount-v0.4.5",

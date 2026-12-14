@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.36` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-13` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.36.elf) |
+| **ps5upload** | `v13.1.38` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-14` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.38.elf) |
 | **onionHEN** | `v1.0.0-beta7` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-13` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta7.elf) |
 | **Kraken Mount** | `v0.5.0` | Minimalist PS5 game mounter | `2026-12-13` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.5.0.elf) |
 | **nexHEN** | `v1.10` | Homebrew enabler for PS5 built from the ground up with various features | `2026-12-13` | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nexHEN_v1.10.elf) |
