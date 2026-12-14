@@ -1,16 +1,57 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.35.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.35.elf",
+    "filename": "ps5upload_v13.1.36.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.36.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.36/ps5upload-13.1.36.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
     "last_update": "2026-12-13",
-    "version": "v13.1.35",
+    "version": "v13.1.36",
     "category": "Networking & Servers",
-    "checksum": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976",
+    "checksum": "622718cc2590118669c4d5cf73b2e352eab6b80ad20211f53519f78bfd2ecee3",
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+  },
+  {
+    "name": "onionHEN",
+    "filename": "onionHEN_v1.0.0-beta7.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta7.elf",
+    "source": "https://github.com/aydencharles/onionHEN/releases",
+    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
+    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+    "last_update": "2026-12-13",
+    "version": "v1.0.0-beta7",
+    "category": "System & Jailbreak",
+    "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
+    "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+  },
+  {
+    "name": "kraken-mount",
+    "filename": "kraken-mount_v0.5.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.5.0.elf",
+    "source": "https://github.com/quer3q/kraken-mount/releases",
+    "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
+    "asset_pattern": "^kraken-mount\\.elf$",
+    "description": "Minimalist PS5 game mounter",
+    "last_update": "2026-12-13",
+    "version": "v0.5.0",
+    "category": "Games",
+    "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
+    "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
+  },
+  {
+    "name": "nexHEN",
+    "filename": "nexHEN_v1.10.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nexHEN_v1.10.elf",
+    "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+    "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
+    "asset_pattern": "PS5\\.elf$",
+    "description": "Homebrew enabler for PS5 built from the ground up with various features",
+    "last_update": "2026-12-13",
+    "version": "v1.10",
+    "category": "System & Jailbreak",
+    "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
+    "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
   },
   {
     "name": "ps5-dump-forge",
@@ -24,33 +65,6 @@
     "category": "Games",
     "checksum": "033ae5e174f536ca416ab74c3bd0142d80bcc275fe9f128eaaf5c0a166795883",
     "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
-  },
-  {
-    "name": "onionHEN",
-    "filename": "onionHEN_v1.0.0-beta6.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta6.elf",
-    "source": "https://github.com/aydencharles/onionHEN/releases",
-    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta6/OnionHEN.elf",
-    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-    "last_update": "2026-12-11",
-    "version": "v1.0.0-beta6",
-    "category": "System & Jailbreak",
-    "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
-    "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-  },
-  {
-    "name": "kraken-mount",
-    "filename": "kraken-mount_v0.4.5.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.4.5.elf",
-    "source": "https://github.com/quer3q/kraken-mount/releases",
-    "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
-    "asset_pattern": "^kraken-mount\\.elf$",
-    "description": "Minimalist PS5 game mounter",
-    "last_update": "2026-12-10",
-    "version": "v0.4.5",
-    "category": "Games",
-    "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
-    "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
   },
   {
     "name": "PS5-LiteJB",
@@ -91,20 +105,6 @@
     "category": "Monitoring & Debugging",
     "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
     "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
-  },
-  {
-    "name": "nexHEN",
-    "filename": "nexHEN_v1.05.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nexHEN_v1.05.elf",
-    "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-    "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
-    "asset_pattern": "PS5\\.elf$",
-    "description": "Homebrew enabler for PS5 built from the ground up with various features",
-    "last_update": "2026-12-09",
-    "version": "v1.05",
-    "category": "System & Jailbreak",
-    "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
-    "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
   },
   {
     "name": "NeoEnabler",
