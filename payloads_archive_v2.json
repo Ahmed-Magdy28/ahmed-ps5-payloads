@@ -183,6 +183,21 @@
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
+      "id": "kstuff-ng-v1.04",
+      "payload_id": "kstuff-ng",
+      "name": "kstuff-ng (v1.04)",
+      "filename": "kstuff-ng_v1.04.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-ng_v1.04.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
+      "last_update": "2026-12-04",
+      "version": "v1.04",
+      "category": "System & Jailbreak",
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
+    },
+    {
       "id": "ps5-web-file-manager-v1.15",
       "payload_id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager (v1.15)",
