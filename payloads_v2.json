@@ -17,6 +17,34 @@
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
+      "id": "onionhen",
+      "name": "onionHEN",
+      "filename": "onionHEN_v1.0.0-beta9.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta9.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+      "last_update": "2026-12-17",
+      "version": "v1.0.0-beta9",
+      "category": "System & Jailbreak",
+      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
+      "id": "garlic-savemgr",
+      "name": "garlic-savemgr",
+      "filename": "garlic-savemgr_v2.0.6.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.6.elf",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+      "last_update": "2026-12-17",
+      "version": "v2.0.6",
+      "category": "Files & Saves",
+      "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
+      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
+    },
+    {
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff-ng_v1.05.elf",
@@ -71,20 +99,6 @@
       "category": "Networking & Servers",
       "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
-    },
-    {
-      "id": "onionhen",
-      "name": "onionHEN",
-      "filename": "onionHEN_v1.0.0-beta8.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta8.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
-      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-      "last_update": "2026-12-14",
-      "version": "v1.0.0-beta8",
-      "category": "System & Jailbreak",
-      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
       "id": "kraken-mount",
@@ -272,20 +286,6 @@
       "category": "Games",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
-    },
-    {
-      "id": "garlic-savemgr",
-      "name": "garlic-savemgr",
-      "filename": "garlic-savemgr_v2.0.4.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.4.elf",
-      "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
-      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "last_update": "2026-12-04",
-      "version": "v2.0.4",
-      "category": "Files & Saves",
-      "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
-      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
       "id": "ps5save",

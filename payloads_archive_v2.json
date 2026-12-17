@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "onionhen-v1.0.0-beta8",
+      "payload_id": "onionhen",
+      "name": "onionHEN (v1.0.0-beta8)",
+      "filename": "onionHEN_v1.0.0-beta8.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta8.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
+      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+      "last_update": "2026-12-14",
+      "version": "v1.0.0-beta8",
+      "category": "System & Jailbreak",
+      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
       "id": "ps5upload-v13.1.38",
       "payload_id": "ps5upload",
       "name": "ps5upload (v13.1.38)",
@@ -108,21 +123,6 @@
       "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
     },
     {
-      "id": "onionhen-v1.0.0-beta5",
-      "payload_id": "onionhen",
-      "name": "onionHEN (v1.0.0-beta5)",
-      "filename": "onionHEN_v1.0.0-beta5.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta5.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
-      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-      "last_update": "2026-12-10",
-      "version": "v1.0.0-beta5",
-      "category": "System & Jailbreak",
-      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-    },
-    {
       "id": "ps5-web-file-manager-v1.16",
       "payload_id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager (v1.16)",
@@ -196,6 +196,21 @@
       "category": "Games",
       "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+    },
+    {
+      "id": "garlic-savemgr-v2.0.4",
+      "payload_id": "garlic-savemgr",
+      "name": "garlic-savemgr (v2.0.4)",
+      "filename": "garlic-savemgr_v2.0.4.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.4.elf",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+      "last_update": "2026-12-04",
+      "version": "v2.0.4",
+      "category": "Files & Saves",
+      "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
+      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
       "id": "kstuff-ng-v1.04",
