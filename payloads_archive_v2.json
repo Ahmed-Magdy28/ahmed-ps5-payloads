@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload-v13.1.39",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v13.1.39)",
+      "filename": "ps5upload_v13.1.39.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.39.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/ps5upload-13.1.39.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-17",
+      "version": "v13.1.39",
+      "category": "Networking & Servers",
+      "checksum": "6579c7f0d39c33751804cc71378ae682ab18b04349ce471f19efd8e524a17b94",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "onionhen-v1.0.0-beta8",
       "payload_id": "onionhen",
       "name": "onionHEN (v1.0.0-beta8)",
@@ -75,21 +90,6 @@
       "version": "v13.1.36",
       "category": "Networking & Servers",
       "checksum": "622718cc2590118669c4d5cf73b2e352eab6b80ad20211f53519f78bfd2ecee3",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "ps5upload-v13.1.35",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v13.1.35)",
-      "filename": "ps5upload_v13.1.35.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.35.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-13",
-      "version": "v13.1.35",
-      "category": "Networking & Servers",
-      "checksum": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
