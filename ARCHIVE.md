@@ -14,9 +14,9 @@ https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads
 
 | Payload | Version | Released | Category | Source | Download |
 | --- | --- | --- | --- | --- | --- |
+| **ps5upload (v13.1.46)** | `v13.1.46` | `2026-12-19` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.46.elf) |
 | **ps5upload (v13.1.45)** | `v13.1.45` | `2026-12-19` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.45.elf) |
 | **ps5upload (v13.1.44)** | `v13.1.44` | `2026-12-19` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.44.elf) |
-| **ps5upload (v13.1.43)** | `v13.1.43` | `2026-12-18` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.43.elf) |
 | **garlic-savemgr (v2.0.6)** | `v2.0.6` | `2026-12-17` | Files & Saves | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.6.elf) |
 | **Kraken Mount (v0.5.1)** | `v0.5.1` | `2026-12-14` | Games | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.5.1.elf) |
 | **onionHEN (v1.0.0-beta8)** | `v1.0.0-beta8` | `2026-12-14` | System & Jailbreak | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta8.elf) |
@@ -36,3 +36,4 @@ https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads
 | **PrefBar (v0.3.1)** | `v0.3.1` | `2026-11-24` | Monitoring & Debugging | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PrefBar_v0.3.1.elf) |
 | **ftpsrv (v0.22)** | `v0.22` | `2026-11-08` | Networking & Servers | [Source](https://github.com/ps5-payload-dev/ftpsrv/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ftpsrv_v0.22.elf) |
 | **ps5-exporter (v0.3.1)** | `v0.3.1` | `2026-10-19` | Monitoring & Debugging | [Source](https://github.com/Marice/ps5-exporter/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-exporter_v0.3.1.elf) |
+| **BFpilot (v0.4.4)** | `v0.4.4` | `2026-08-11` | Files & Saves | [Source](https://github.com/ItsBlurf/BFpilot/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/BFpilot_v0.4.4.elf) |

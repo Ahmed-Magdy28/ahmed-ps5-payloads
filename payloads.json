@@ -1,15 +1,15 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.46.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.46.elf",
+    "filename": "ps5upload_v13.1.47.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.47.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/ps5upload-13.1.46.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.47/ps5upload-13.1.47.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-19",
-    "version": "v13.1.46",
+    "last_update": "2026-12-20",
+    "version": "v13.1.47",
     "category": "Networking & Servers",
-    "checksum": "2d555c400bf95a1ed1d6f73557d3971a78a0464fe93a9eb83876b733adb0726c",
+    "checksum": "4fbe7a1003aa3ab14192e77e98a607c8eb273365be7b12283be9dc4d59c85b31",
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
   },
   {
@@ -51,6 +51,19 @@
     "category": "Games",
     "checksum": "a537692f940034c70371f72fada42314cddecc1500140fe1cf9df60b4f77bf83",
     "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
+  },
+  {
+    "name": "BFpilot",
+    "filename": "BFpilot_v0.5.0.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/BFpilot_v0.5.0.elf",
+    "source": "https://github.com/ItsBlurf/BFpilot/releases",
+    "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
+    "description": "Lightweight PS5 file manager, browser based",
+    "last_update": "2026-12-19",
+    "version": "v0.5.0",
+    "category": "Files & Saves",
+    "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
+    "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
   },
   {
     "name": "onionHEN",
@@ -554,19 +567,6 @@
     "category": "Utilities & Tools",
     "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
     "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
-  },
-  {
-    "name": "BFpilot",
-    "filename": "BFpilot_v0.4.4.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/BFpilot_v0.4.4.elf",
-    "source": "https://github.com/ItsBlurf/BFpilot/releases",
-    "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.4/bfpilot.elf",
-    "description": "Lightweight PS5 file manager, browser based",
-    "last_update": "2026-08-11",
-    "version": "v0.4.4",
-    "category": "Files & Saves",
-    "checksum": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1",
-    "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
   },
   {
     "name": "nanoDNS",
