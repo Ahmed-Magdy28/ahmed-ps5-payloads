@@ -14,9 +14,10 @@ https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads
 
 | Payload | Version | Released | Category | Source | Download |
 | --- | --- | --- | --- | --- | --- |
+| **ps5upload (v13.1.52)** | `v13.1.52` | `2026-12-21` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.52.elf) |
 | **ps5upload (v13.1.51)** | `v13.1.51` | `2026-12-21` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.51.elf) |
 | **ps5upload (v13.1.49)** | `v13.1.49` | `2026-12-20` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.49.elf) |
-| **ps5upload (v13.1.48)** | `v13.1.48` | `2026-12-20` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.48.elf) |
+| **BFpilot (v0.5.0)** | `v0.5.0` | `2026-12-19` | Files & Saves | [Source](https://github.com/ItsBlurf/BFpilot/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/BFpilot_v0.5.0.elf) |
 | **onionHEN (v1.0.0-beta9)** | `v1.0.0-beta9` | `2026-12-17` | System & Jailbreak | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta9.elf) |
 | **garlic-savemgr (v2.0.6)** | `v2.0.6` | `2026-12-17` | Files & Saves | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.6.elf) |
 | **Kraken Mount (v0.5.1)** | `v0.5.1` | `2026-12-14` | Games | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.5.1.elf) |
