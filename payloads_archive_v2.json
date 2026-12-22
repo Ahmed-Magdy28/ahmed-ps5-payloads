@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload-v13.1.53",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v13.1.53)",
+      "filename": "ps5upload_v13.1.53.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.53.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/ps5upload-13.1.53.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-22",
+      "version": "v13.1.53",
+      "category": "Networking & Servers",
+      "checksum": "3a8f2df82aaac969b897247846355c56414fd952f1295b057d70edff28409972",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "ps5upload-v13.1.52",
       "payload_id": "ps5upload",
       "name": "ps5upload (v13.1.52)",
@@ -33,19 +48,19 @@
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
-      "id": "ps5upload-v13.1.49",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v13.1.49)",
-      "filename": "ps5upload_v13.1.49.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.49.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/ps5upload-13.1.49.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-20",
-      "version": "v13.1.49",
-      "category": "Networking & Servers",
-      "checksum": "5fc9427d114fa318340ea83312eb869b2c0f0e332d5234cc40afde9e62526c5f",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+      "id": "ps5-dump-forge-v0.7.0",
+      "payload_id": "ps5-dump-forge",
+      "name": "ps5-dump-forge (v0.7.0)",
+      "filename": "ps5-dump-forge_v0.7.0.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.7.0.elf",
+      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+      "description": "A toolkit for working with PS5 game dumps",
+      "last_update": "2026-12-19",
+      "version": "v0.7.0",
+      "category": "Games",
+      "checksum": "f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824",
+      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
       "id": "bfpilot-v0.5.0",
@@ -241,21 +256,6 @@
       "category": "System & Jailbreak",
       "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0",
       "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
-    },
-    {
-      "id": "ps5-dump-forge-v0.6.2",
-      "payload_id": "ps5-dump-forge",
-      "name": "ps5-dump-forge (v0.6.2)",
-      "filename": "ps5-dump-forge_v0.6.2.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.6.2.elf",
-      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
-      "description": "A toolkit for working with PS5 game dumps",
-      "last_update": "2026-12-05",
-      "version": "v0.6.2",
-      "category": "Games",
-      "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
-      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
       "id": "garlic-savemgr-v2.0.4",
