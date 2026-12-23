@@ -14,9 +14,9 @@ https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads
 
 | Payload | Version | Released | Category | Source | Download |
 | --- | --- | --- | --- | --- | --- |
+| **ps5upload (v13.1.55)** | `v13.1.55` | `2026-12-22` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.55.elf) |
 | **ps5upload (v13.1.53)** | `v13.1.53` | `2026-12-22` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.53.elf) |
 | **ps5upload (v13.1.52)** | `v13.1.52` | `2026-12-21` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.52.elf) |
-| **ps5upload (v13.1.51)** | `v13.1.51` | `2026-12-21` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.51.elf) |
 | **Kraken Mount (v0.6.0)** | `v0.6.0` | `2026-12-19` | Games | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.6.0.elf) |
 | **ps5-dump-forge (v0.7.0)** | `v0.7.0` | `2026-12-19` | Games | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.7.0.elf) |
 | **BFpilot (v0.5.0)** | `v0.5.0` | `2026-12-19` | Files & Saves | [Source](https://github.com/ItsBlurf/BFpilot/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/BFpilot_v0.5.0.elf) |

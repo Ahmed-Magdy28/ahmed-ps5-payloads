@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.55` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-22` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.55.elf) |
+| **ps5upload** | `v13.1.56` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-23` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.56.elf) |
 | **ps5-dump-forge** | `v0.7.1` | A toolkit for working with PS5 game dumps | `2026-12-22` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.7.1.elf) |
 | **Kraken Mount** | `v0.6.1` | Minimalist PS5 game mounter | `2026-12-22` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.6.1.elf) |
 | **ps5-web-file-manager** | `v1.18` | A file manager for PS5 with a web UI | `2026-12-22` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf) |
