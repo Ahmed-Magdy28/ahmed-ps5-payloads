@@ -5,15 +5,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.56.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.56.elf",
+      "filename": "ps5upload_v13.1.57.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.57.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
       "last_update": "2026-12-23",
-      "version": "v13.1.56",
+      "version": "v13.1.57",
       "category": "Networking & Servers",
-      "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
+      "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -58,6 +58,36 @@
       "category": "Utilities & Tools",
       "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
       "icon_key": "c056a87a3134ccd14cecb017514c0cfe39d75b66518bd1f22e4309f427ef6d8e"
+    },
+    {
+      "id": "pswloader",
+      "name": "PSWloader",
+      "filename": "PSWloader_v1.4.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.elf",
+      "source": "https://github.com/mr-Native/PSWloader/releases",
+      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4/PSWloader.elf",
+      "asset_pattern": "^PSWloader\\.elf$",
+      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
+      "last_update": "2026-12-23",
+      "version": "v1.4",
+      "category": "Loaders",
+      "checksum": "e3e1b4ac7df8cb3f662b3b00bc4c05bd7e56d86e61be6cbaf0ce3514210ebd44",
+      "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
+    },
+    {
+      "id": "shadowmountplus",
+      "name": "ShadowMountPlus",
+      "filename": "ShadowMountPlus_1.17beta13b.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ShadowMountPlus_1.17beta13b.elf",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/ShadowMountPlus_1.17beta13b.zip",
+      "extract_file": "shadowmountplus.elf",
+      "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
+      "last_update": "2026-12-23",
+      "version": "1.17beta13b",
+      "category": "Games",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
       "id": "ps5-web-file-manager",
@@ -258,21 +288,6 @@
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
     },
     {
-      "id": "pswloader",
-      "name": "PSWloader",
-      "filename": "PSWloader_v1.3.31.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.3.31.elf",
-      "source": "https://github.com/mr-Native/PSWloader/releases",
-      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.3.31/PSWloader.elf",
-      "asset_pattern": "^PSWloader\\.elf$",
-      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-      "last_update": "2026-12-07",
-      "version": "v1.3.31",
-      "category": "Loaders",
-      "checksum": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f",
-      "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
-    },
-    {
       "id": "pldmgr",
       "name": "pldmgr",
       "filename": "pldmgr_v0.6.6.elf",
@@ -458,21 +473,6 @@
       "category": "Utilities & Tools",
       "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
-    },
-    {
-      "id": "shadowmountplus",
-      "name": "ShadowMountPlus",
-      "filename": "ShadowMountPlus_1.7beta12.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ShadowMountPlus_1.7beta12.elf",
-      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip",
-      "extract_file": "shadowmountplus.elf",
-      "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
-      "last_update": "2026-11-08",
-      "version": "1.7beta12",
-      "category": "Games",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-      "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
       "id": "cheatrunner",

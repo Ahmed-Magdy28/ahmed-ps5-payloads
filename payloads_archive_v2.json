@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload-v13.1.56",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v13.1.56)",
+      "filename": "ps5upload_v13.1.56.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.56.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-23",
+      "version": "v13.1.56",
+      "category": "Networking & Servers",
+      "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "kraken-mount-v0.6.1",
       "payload_id": "kraken-mount",
       "name": "Kraken Mount (v0.6.1)",
@@ -60,21 +75,6 @@
       "version": "v13.1.53",
       "category": "Networking & Servers",
       "checksum": "3a8f2df82aaac969b897247846355c56414fd952f1295b057d70edff28409972",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "ps5upload-v13.1.52",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v13.1.52)",
-      "filename": "ps5upload_v13.1.52.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.52.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/ps5upload-13.1.52.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-21",
-      "version": "v13.1.52",
-      "category": "Networking & Servers",
-      "checksum": "b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -273,6 +273,21 @@
       "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
     },
     {
+      "id": "pswloader-v1.3.31",
+      "payload_id": "pswloader",
+      "name": "PSWloader (v1.3.31)",
+      "filename": "PSWloader_v1.3.31.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.3.31.elf",
+      "source": "https://github.com/mr-Native/PSWloader/releases",
+      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.3.31/PSWloader.elf",
+      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
+      "last_update": "2026-12-07",
+      "version": "v1.3.31",
+      "category": "Loaders",
+      "checksum": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f",
+      "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
+    },
+    {
       "id": "wfm-7zip-helper-v26.06-0",
       "payload_id": "wfm-7zip-helper",
       "name": "wfm-7zip-helper (v26.06-0)",
@@ -346,6 +361,21 @@
       "category": "Monitoring & Debugging",
       "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
       "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
+    },
+    {
+      "id": "shadowmountplus-1.7beta12",
+      "payload_id": "shadowmountplus",
+      "name": "ShadowMountPlus (1.7beta12)",
+      "filename": "ShadowMountPlus_1.7beta12.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ShadowMountPlus_1.7beta12.elf",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip",
+      "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
+      "last_update": "2026-11-08",
+      "version": "1.7beta12",
+      "category": "Games",
+      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
+      "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
       "id": "ftpsrv-v0.22",
