@@ -3,6 +3,36 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "kraken-mount-v0.6.1",
+      "payload_id": "kraken-mount",
+      "name": "Kraken Mount (v0.6.1)",
+      "filename": "kraken-mount_v0.6.1.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.6.1.elf",
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf",
+      "description": "Minimalist PS5 game mounter",
+      "last_update": "2026-12-22",
+      "version": "v0.6.1",
+      "category": "Games",
+      "checksum": "7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c",
+      "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
+    },
+    {
+      "id": "ps5-dump-forge-v0.7.1",
+      "payload_id": "ps5-dump-forge",
+      "name": "ps5-dump-forge (v0.7.1)",
+      "filename": "ps5-dump-forge_v0.7.1.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.7.1.elf",
+      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
+      "description": "A toolkit for working with PS5 game dumps",
+      "last_update": "2026-12-22",
+      "version": "v0.7.1",
+      "category": "Games",
+      "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
+      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+    },
+    {
       "id": "ps5upload-v13.1.55",
       "payload_id": "ps5upload",
       "name": "ps5upload (v13.1.55)",
@@ -168,21 +198,6 @@
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
-      "id": "kraken-mount-v0.5.0",
-      "payload_id": "kraken-mount",
-      "name": "Kraken Mount (v0.5.0)",
-      "filename": "kraken-mount_v0.5.0.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.5.0.elf",
-      "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
-      "description": "Minimalist PS5 game mounter",
-      "last_update": "2026-12-13",
-      "version": "v0.5.0",
-      "category": "Games",
-      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
-      "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
-    },
-    {
       "id": "onionhen-v1.0.0-beta7",
       "payload_id": "onionhen",
       "name": "onionHEN (v1.0.0-beta7)",
@@ -241,21 +256,6 @@
       "category": "System & Jailbreak",
       "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
       "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
-    },
-    {
-      "id": "ps5-dump-forge-v0.6.3",
-      "payload_id": "ps5-dump-forge",
-      "name": "ps5-dump-forge (v0.6.3)",
-      "filename": "ps5-dump-forge_v0.6.3.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.6.3.elf",
-      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf",
-      "description": "A toolkit for working with PS5 game dumps",
-      "last_update": "2026-12-09",
-      "version": "v0.6.3",
-      "category": "Games",
-      "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
-      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
       "id": "nexhen-v1.00",
@@ -361,6 +361,21 @@
       "category": "Networking & Servers",
       "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
+    },
+    {
+      "id": "welcomehubactivator-v1.2.0",
+      "payload_id": "welcomehubactivator",
+      "name": "WelcomeHubActivator (v1.2.0)",
+      "filename": "WelcomeHubActivator_v1.2.0.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/WelcomeHubActivator_v1.2.0.elf",
+      "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
+      "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
+      "description": "A PS5 ELF payload that enables the Welcome Hub.",
+      "last_update": "2026-10-23",
+      "version": "v1.2.0",
+      "category": "Utilities & Tools",
+      "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
+      "icon_key": "c056a87a3134ccd14cecb017514c0cfe39d75b66518bd1f22e4309f427ef6d8e"
     },
     {
       "id": "ps5-exporter-v0.3.1",

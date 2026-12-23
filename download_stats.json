@@ -1110,5 +1110,13 @@
   "ps5upload_v13.1.51.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-23"
+  },
+  "kraken-mount_v0.5.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-23"
+  },
+  "ps5-dump-forge_v0.6.3.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-23"
   }
 }
