@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload-v14.0.1",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v14.0.1)",
+      "filename": "ps5upload_v14.0.1.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.1.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-24",
+      "version": "v14.0.1",
+      "category": "Networking & Servers",
+      "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "pswloader-v1.4.1",
       "payload_id": "pswloader",
       "name": "PSWloader (v1.4.1)",
@@ -91,21 +106,6 @@
       "category": "Games",
       "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
-    },
-    {
-      "id": "ps5upload-v13.1.55",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v13.1.55)",
-      "filename": "ps5upload_v13.1.55.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.55.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/ps5upload-13.1.55.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-22",
-      "version": "v13.1.55",
-      "category": "Networking & Servers",
-      "checksum": "b82f1dd7fdf88e2e8c79b74491d6b28fd95c1a468814cdcf2f31c5aab57f95bc",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "kraken-mount-v0.6.0",
@@ -451,6 +451,21 @@
       "category": "Monitoring & Debugging",
       "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
+    },
+    {
+      "id": "ftpsrv-drakmor-1.16-ng-stable",
+      "payload_id": "ftpsrv-drakmor",
+      "name": "ftpsrv-drakmor (1.16-ng-stable)",
+      "filename": "ftpsrv-drakmor_1.16-ng-stable.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ftpsrv-drakmor_1.16-ng-stable.elf",
+      "source": "https://github.com/drakmor/ftpsrv/releases",
+      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
+      "description": "drakmor's fork of ftpsrv",
+      "last_update": "2026-09-20",
+      "version": "1.16-ng-stable",
+      "category": "Networking & Servers",
+      "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "bfpilot-v0.4.4",
