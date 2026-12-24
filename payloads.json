@@ -1,5 +1,19 @@
 [
   {
+    "name": "PSWloader",
+    "filename": "PSWloader_v1.4.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.1.elf",
+    "source": "https://github.com/mr-Native/PSWloader/releases",
+    "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.1/PSWloader.elf",
+    "asset_pattern": "^PSWloader\\.elf$",
+    "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
+    "last_update": "2026-12-24",
+    "version": "v1.4.1",
+    "category": "Loaders",
+    "checksum": "96e3887d7201667f8348b8c3c8bb2c593a7ea3f444fb8c4804b32997cf257cca",
+    "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v13.1.57.elf",
     "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.57.elf",
@@ -51,20 +65,6 @@
     "category": "Utilities & Tools",
     "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
     "icon_key": "c056a87a3134ccd14cecb017514c0cfe39d75b66518bd1f22e4309f427ef6d8e"
-  },
-  {
-    "name": "PSWloader",
-    "filename": "PSWloader_v1.4.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.elf",
-    "source": "https://github.com/mr-Native/PSWloader/releases",
-    "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4/PSWloader.elf",
-    "asset_pattern": "^PSWloader\\.elf$",
-    "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-    "last_update": "2026-12-23",
-    "version": "v1.4",
-    "category": "Loaders",
-    "checksum": "e3e1b4ac7df8cb3f662b3b00bc4c05bd7e56d86e61be6cbaf0ce3514210ebd44",
-    "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
   },
   {
     "name": "ShadowMountPlus",
