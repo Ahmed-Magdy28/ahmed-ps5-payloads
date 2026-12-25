@@ -1,16 +1,43 @@
 [
   {
+    "name": "garlic-savemgr",
+    "filename": "garlic-savemgr_v2.0.8-sdk-src.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.8-sdk-src.elf",
+    "source": "https://github.com/earthonion/garlic-savemgr/releases",
+    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
+    "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+    "last_update": "2026-12-25",
+    "version": "v2.0.8-sdk-src",
+    "category": "Files & Saves",
+    "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
+    "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
+  },
+  {
+    "name": "nexHEN",
+    "filename": "nexHEN_v1.50.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nexHEN_v1.50.elf",
+    "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+    "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+    "asset_pattern": "PS5\\.elf$",
+    "description": "Homebrew enabler for PS5 built from the ground up with various features",
+    "last_update": "2026-12-25",
+    "version": "v1.50",
+    "category": "System & Jailbreak",
+    "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+    "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
+  },
+  {
     "name": "PSWloader",
-    "filename": "PSWloader_v1.4.11.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.11.elf",
+    "filename": "PSWloader_v1.4.12.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.12.elf",
     "source": "https://github.com/mr-Native/PSWloader/releases",
-    "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.11/PSWloader.elf",
+    "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.12/PSWloader.elf",
     "asset_pattern": "^PSWloader\\.elf$",
     "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
     "last_update": "2026-12-24",
-    "version": "v1.4.11",
+    "version": "v1.4.12",
     "category": "Loaders",
-    "checksum": "dff41a6b5b1873e7ca89ae40be20ca084e3d6114f05398aa8ea9d6e8cd5c02d1",
+    "checksum": "23633381f01b6bcca6b9493757f0948291e87db83e9fd3dadf516d655d86b927",
     "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
   },
   {
@@ -25,6 +52,33 @@
     "category": "Networking & Servers",
     "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+  },
+  {
+    "name": "PrefBar",
+    "filename": "PrefBar_v0.4.1.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PrefBar_v0.4.1.elf",
+    "source": "https://github.com/X1NONs/PrefBar/releases",
+    "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
+    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+    "last_update": "2026-12-24",
+    "version": "v0.4.1",
+    "category": "Monitoring & Debugging",
+    "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
+    "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
+  },
+  {
+    "name": "zftpd",
+    "filename": "zftpd_1.7.2.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/zftpd_1.7.2.elf",
+    "source": "https://github.com/seregonwar/zftpd/releases",
+    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+    "asset_pattern": "zhttp",
+    "description": "Zero-copy FTP/HTTP Server",
+    "last_update": "2026-12-24",
+    "version": "1.7.2",
+    "category": "Networking & Servers",
+    "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
+    "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
   },
   {
     "name": "ps5-dump-forge",
@@ -146,19 +200,6 @@
     "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
   },
   {
-    "name": "garlic-savemgr",
-    "filename": "garlic-savemgr_v2.0.8.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.8.elf",
-    "source": "https://github.com/earthonion/garlic-savemgr/releases",
-    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
-    "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-    "last_update": "2026-12-19",
-    "version": "v2.0.8",
-    "category": "Files & Saves",
-    "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
-    "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
-  },
-  {
     "name": "kstuff-ng",
     "filename": "kstuff-ng_v1.05.elf",
     "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-ng_v1.05.elf",
@@ -172,19 +213,6 @@
     "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
   },
   {
-    "name": "PrefBar",
-    "filename": "PrefBar_v0.4.0.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PrefBar_v0.4.0.elf",
-    "source": "https://github.com/X1NONs/PrefBar/releases",
-    "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
-    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
-    "last_update": "2026-12-16",
-    "version": "v0.4.0",
-    "category": "Monitoring & Debugging",
-    "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
-    "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
-  },
-  {
     "name": "ftpsrv",
     "filename": "ftpsrv_v0.23.elf",
     "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ftpsrv_v0.23.elf",
@@ -196,20 +224,6 @@
     "category": "Networking & Servers",
     "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
     "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
-  },
-  {
-    "name": "nexHEN",
-    "filename": "nexHEN_v1.10.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nexHEN_v1.10.elf",
-    "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-    "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
-    "asset_pattern": "PS5\\.elf$",
-    "description": "Homebrew enabler for PS5 built from the ground up with various features",
-    "last_update": "2026-12-13",
-    "version": "v1.10",
-    "category": "System & Jailbreak",
-    "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
-    "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
   },
   {
     "name": "PS5-LiteJB",
@@ -356,20 +370,6 @@
     "category": "Games",
     "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
     "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
-  },
-  {
-    "name": "zftpd",
-    "filename": "zftpd_v1.7.1.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/zftpd_v1.7.1.elf",
-    "source": "https://github.com/seregonwar/zftpd/releases",
-    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf",
-    "asset_pattern": "zhttp",
-    "description": "Zero-copy FTP/HTTP Server",
-    "last_update": "2026-11-27",
-    "version": "v1.7.1",
-    "category": "Networking & Servers",
-    "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
-    "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
   },
   {
     "name": "elfldr",
