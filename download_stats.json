@@ -1134,5 +1134,17 @@
   "PSWloader_v1.3.31.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-25"
+  },
+  "kraken-mount_v0.5.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-25"
+  },
+  "ps5upload_v13.1.56.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-25"
+  },
+  "PSWloader_v1.4.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-25"
   }
 }
