@@ -3,6 +3,36 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload-v14.0.3",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v14.0.3)",
+      "filename": "ps5upload_v14.0.3.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.3.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-25",
+      "version": "v14.0.3",
+      "category": "Networking & Servers",
+      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "pswloader-v1.4.14",
+      "payload_id": "pswloader",
+      "name": "PSWloader (v1.4.14)",
+      "filename": "PSWloader_v1.4.14.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.14.elf",
+      "source": "https://github.com/mr-Native/PSWloader/releases",
+      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.14/PSWloader.elf",
+      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
+      "last_update": "2026-12-25",
+      "version": "v1.4.14",
+      "category": "Loaders",
+      "checksum": "9b8713e86536722618a6dfeba4d20076700df2bdc772872de779ded1a1688c01",
+      "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
+    },
+    {
       "id": "ps5upload-v14.0.2",
       "payload_id": "ps5upload",
       "name": "ps5upload (v14.0.2)",
@@ -63,21 +93,6 @@
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
-      "id": "pswloader-v1.4.1",
-      "payload_id": "pswloader",
-      "name": "PSWloader (v1.4.1)",
-      "filename": "PSWloader_v1.4.1.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.1.elf",
-      "source": "https://github.com/mr-Native/PSWloader/releases",
-      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.1/PSWloader.elf",
-      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-      "last_update": "2026-12-24",
-      "version": "v1.4.1",
-      "category": "Loaders",
-      "checksum": "96e3887d7201667f8348b8c3c8bb2c593a7ea3f444fb8c4804b32997cf257cca",
-      "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
-    },
-    {
       "id": "kraken-mount-v0.6.2",
       "payload_id": "kraken-mount",
       "name": "Kraken Mount (v0.6.2)",
@@ -91,21 +106,6 @@
       "category": "Games",
       "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
       "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
-    },
-    {
-      "id": "ps5upload-v13.1.57",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v13.1.57)",
-      "filename": "ps5upload_v13.1.57.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v13.1.57.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-23",
-      "version": "v13.1.57",
-      "category": "Networking & Servers",
-      "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "kraken-mount-v0.6.1",
