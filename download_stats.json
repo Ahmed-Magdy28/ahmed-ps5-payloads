@@ -1170,5 +1170,9 @@
   "PSWloader_v1.4.11.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-26"
+  },
+  "zftpd_v1.7.1.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-26"
   }
 }
