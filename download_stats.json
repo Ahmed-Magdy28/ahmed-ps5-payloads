@@ -1162,5 +1162,13 @@
   "ps5upload_v14.0.2.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-26"
+  },
+  "ps5upload_v14.0.3.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-26"
+  },
+  "PSWloader_v1.4.11.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
   }
 }

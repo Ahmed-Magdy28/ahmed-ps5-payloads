@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload-v14.0.9",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v14.0.9)",
+      "filename": "ps5upload_v14.0.9.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.9.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.9/ps5upload-14.0.9.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-26",
+      "version": "v14.0.9",
+      "category": "Networking & Servers",
+      "checksum": "ecb9af6a035af2d54e524414cc2bb322d3089ec7ff27c51da8a03f59f5430714",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "zftpd-v1.8.0",
       "payload_id": "zftpd",
       "name": "zftpd (v1.8.0)",
@@ -33,6 +48,21 @@
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
+      "id": "pswloader-v1.4.15",
+      "payload_id": "pswloader",
+      "name": "PSWloader (v1.4.15)",
+      "filename": "PSWloader_v1.4.15.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.15.elf",
+      "source": "https://github.com/mr-Native/PSWloader/releases",
+      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.15/PSWloader.elf",
+      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
+      "last_update": "2026-12-25",
+      "version": "v1.4.15",
+      "category": "Loaders",
+      "checksum": "68b81c7c3dbf4a71c230c5e6c270533e037fec9b459d3aa99e9926c43ab8f5f6",
+      "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
+    },
+    {
       "id": "ps5upload-v14.0.4",
       "payload_id": "ps5upload",
       "name": "ps5upload (v14.0.4)",
@@ -45,21 +75,6 @@
       "version": "v14.0.4",
       "category": "Networking & Servers",
       "checksum": "33ee581e70d5c66420b87cdd4cd9a20df0e2a7106e25e5201e390e0bd0047c27",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "ps5upload-v14.0.3",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v14.0.3)",
-      "filename": "ps5upload_v14.0.3.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.3.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-25",
-      "version": "v14.0.3",
-      "category": "Networking & Servers",
-      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -123,21 +138,6 @@
       "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
     },
     {
-      "id": "pswloader-v1.4.11",
-      "payload_id": "pswloader",
-      "name": "PSWloader (v1.4.11)",
-      "filename": "PSWloader_v1.4.11.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.11.elf",
-      "source": "https://github.com/mr-Native/PSWloader/releases",
-      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.11/PSWloader.elf",
-      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-      "last_update": "2026-12-24",
-      "version": "v1.4.11",
-      "category": "Loaders",
-      "checksum": "dff41a6b5b1873e7ca89ae40be20ca084e3d6114f05398aa8ea9d6e8cd5c02d1",
-      "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
-    },
-    {
       "id": "welcomehubactivator-v1.3.0",
       "payload_id": "welcomehubactivator",
       "name": "WelcomeHubActivator (v1.3.0)",
@@ -196,6 +196,21 @@
       "category": "Games",
       "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+    },
+    {
+      "id": "bfpilot-v0.5.1",
+      "payload_id": "bfpilot",
+      "name": "BFpilot (v0.5.1)",
+      "filename": "BFpilot_v0.5.1.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/BFpilot_v0.5.1.elf",
+      "source": "https://github.com/ItsBlurf/BFpilot/releases",
+      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
+      "description": "Lightweight PS5 file manager, browser based",
+      "last_update": "2026-12-21",
+      "version": "v0.5.1",
+      "category": "Files & Saves",
+      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
+      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
       "id": "garlic-savemgr-v2.0.8",
