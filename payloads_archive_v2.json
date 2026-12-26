@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload-v14.0.4",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v14.0.4)",
+      "filename": "ps5upload_v14.0.4.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.4.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/ps5upload-14.0.4.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-25",
+      "version": "v14.0.4",
+      "category": "Networking & Servers",
+      "checksum": "33ee581e70d5c66420b87cdd4cd9a20df0e2a7106e25e5201e390e0bd0047c27",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "ps5upload-v14.0.3",
       "payload_id": "ps5upload",
       "name": "ps5upload (v14.0.3)",
@@ -31,6 +46,21 @@
       "category": "Loaders",
       "checksum": "9b8713e86536722618a6dfeba4d20076700df2bdc772872de779ded1a1688c01",
       "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
+    },
+    {
+      "id": "zftpd-1.7.2",
+      "payload_id": "zftpd",
+      "name": "zftpd (1.7.2)",
+      "filename": "zftpd_1.7.2.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/zftpd_1.7.2.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+      "description": "Zero-copy FTP/HTTP Server",
+      "last_update": "2026-12-24",
+      "version": "1.7.2",
+      "category": "Networking & Servers",
+      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
       "id": "ps5upload-v14.0.2",
@@ -76,21 +106,6 @@
       "category": "Loaders",
       "checksum": "dff41a6b5b1873e7ca89ae40be20ca084e3d6114f05398aa8ea9d6e8cd5c02d1",
       "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
-    },
-    {
-      "id": "ps5upload-v14.0.1",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v14.0.1)",
-      "filename": "ps5upload_v14.0.1.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.1.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-24",
-      "version": "v14.0.1",
-      "category": "Networking & Servers",
-      "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "kraken-mount-v0.6.2",

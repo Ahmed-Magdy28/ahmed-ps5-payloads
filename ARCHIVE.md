@@ -14,12 +14,13 @@ https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads
 
 | Payload | Version | Released | Category | Source | Download |
 | --- | --- | --- | --- | --- | --- |
+| **ps5upload (v14.0.4)** | `v14.0.4` | `2026-12-25` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.4.elf) |
 | **ps5upload (v14.0.3)** | `v14.0.3` | `2026-12-25` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.3.elf) |
 | **PSWloader (v1.4.14)** | `v1.4.14` | `2026-12-25` | Loaders | [Source](https://github.com/mr-Native/PSWloader/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.14.elf) |
+| **zftpd (1.7.2)** | `1.7.2` | `2026-12-24` | Networking & Servers | [Source](https://github.com/seregonwar/zftpd/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/zftpd_1.7.2.elf) |
 | **ps5upload (v14.0.2)** | `v14.0.2` | `2026-12-24` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.2.elf) |
 | **PSWloader (v1.4.12)** | `v1.4.12` | `2026-12-24` | Loaders | [Source](https://github.com/mr-Native/PSWloader/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.12.elf) |
 | **PSWloader (v1.4.11)** | `v1.4.11` | `2026-12-24` | Loaders | [Source](https://github.com/mr-Native/PSWloader/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/PSWloader_v1.4.11.elf) |
-| **ps5upload (v14.0.1)** | `v14.0.1` | `2026-12-24` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.1.elf) |
 | **Kraken Mount (v0.6.2)** | `v0.6.2` | `2026-12-23` | Games | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.6.2.elf) |
 | **Kraken Mount (v0.6.1)** | `v0.6.1` | `2026-12-22` | Games | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.6.1.elf) |
 | **ps5-dump-forge (v0.7.1)** | `v0.7.1` | `2026-12-22` | Games | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-dump-forge_v0.7.1.elf) |
