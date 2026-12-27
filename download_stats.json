@@ -1174,5 +1174,13 @@
   "zftpd_v1.7.1.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-26"
+  },
+  "kraken-mount_v0.6.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-27"
+  },
+  "ps5upload_v14.0.4.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-27"
   }
 }
