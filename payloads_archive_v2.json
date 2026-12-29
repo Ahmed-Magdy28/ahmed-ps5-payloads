@@ -273,6 +273,21 @@
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
+      "id": "onionhen-v1.0.0-beta10",
+      "payload_id": "onionhen",
+      "name": "onionHEN (v1.0.0-beta10)",
+      "filename": "onionHEN_v1.0.0-beta10.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta10.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf",
+      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+      "last_update": "2026-12-21",
+      "version": "v1.0.0-beta10",
+      "category": "System & Jailbreak",
+      "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b",
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
       "id": "bfpilot-v0.5.1",
       "payload_id": "bfpilot",
       "name": "BFpilot (v0.5.1)",
@@ -436,21 +451,6 @@
       "category": "System & Jailbreak",
       "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
       "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
-    },
-    {
-      "id": "onionhen-v1.0.0-beta7",
-      "payload_id": "onionhen",
-      "name": "onionHEN (v1.0.0-beta7)",
-      "filename": "onionHEN_v1.0.0-beta7.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/onionHEN_v1.0.0-beta7.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
-      "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-      "last_update": "2026-12-13",
-      "version": "v1.0.0-beta7",
-      "category": "System & Jailbreak",
-      "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
       "id": "ps5-web-file-manager-v1.16",
@@ -736,6 +736,21 @@
       "category": "Loaders",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
+    },
+    {
+      "id": "ps5-date-time-sync-v1.0.0",
+      "payload_id": "ps5-date-time-sync",
+      "name": "ps5-date-time-sync (v1.0.0)",
+      "filename": "ps5-date-time-sync_v1.0.0.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-date-time-sync_v1.0.0.elf",
+      "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
+      "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
+      "description": "Automatically restores the system date and time using public NTP servers",
+      "last_update": "2026-08-24",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
+      "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
     {
       "id": "bfpilot-v0.4.4",
