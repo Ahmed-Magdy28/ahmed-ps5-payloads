@@ -17,6 +17,20 @@
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
     },
     {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload_v14.0.15.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.15.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-29",
+      "version": "v14.0.15",
+      "category": "Networking & Servers",
+      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr_v2.0.12.elf",
@@ -43,20 +57,6 @@
       "category": "Loaders",
       "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36",
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload_v14.0.14.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.14.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-28",
-      "version": "v14.0.14",
-      "category": "Networking & Servers",
-      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "pldmgr",

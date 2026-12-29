@@ -14,9 +14,9 @@ https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads
 
 | Payload | Version | Released | Category | Source | Download |
 | --- | --- | --- | --- | --- | --- |
+| **ps5upload (v14.0.14)** | `v14.0.14` | `2026-12-28` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.14.elf) |
 | **ps5upload (v14.0.13)** | `v14.0.13` | `2026-12-27` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.13.elf) |
 | **ps5upload (v14.0.12)** | `v14.0.12` | `2026-12-27` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.12.elf) |
-| **ps5upload (v14.0.11)** | `v14.0.11` | `2026-12-27` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.11.elf) |
 | **zftpd (v1.8.1)** | `v1.8.1` | `2026-12-26` | Networking & Servers | [Source](https://github.com/seregonwar/zftpd/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/zftpd_v1.8.1.elf) |
 | **zftpd (v1.8.0)** | `v1.8.0` | `2026-12-26` | Networking & Servers | [Source](https://github.com/seregonwar/zftpd/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/zftpd_v1.8.0.elf) |
 | **garlic-savemgr (v2.0.8-sdk-src)** | `v2.0.8-sdk-src` | `2026-12-25` | Files & Saves | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.8-sdk-src.elf) |
