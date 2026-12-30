@@ -1222,5 +1222,21 @@
   "zftpd_1.7.2.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-30"
+  },
+  "garlic-savemgr_v2.0.6.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-30"
+  },
+  "kraken-mount_v0.6.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-30"
+  },
+  "ps5-web-file-manager_v1.15.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-30"
+  },
+  "ps5upload_v14.0.14.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-30"
   }
 }

@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload-v14.0.19",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v14.0.19)",
+      "filename": "ps5upload_v14.0.19.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.19.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.19/ps5upload-14.0.19.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-30",
+      "version": "v14.0.19",
+      "category": "Networking & Servers",
+      "checksum": "154a8affe006526d4b8ecfbfee31b4ab8e5030c3c8257ba7a1cf07b70de99fd7",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "ps5upload-v14.0.18",
       "payload_id": "ps5upload",
       "name": "ps5upload (v14.0.18)",
@@ -33,19 +48,34 @@
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
-      "id": "ps5upload-v14.0.14",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v14.0.14)",
-      "filename": "ps5upload_v14.0.14.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.14.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "id": "garlic-savemgr-v2.0.12",
+      "payload_id": "garlic-savemgr",
+      "name": "garlic-savemgr (v2.0.12)",
+      "filename": "garlic-savemgr_v2.0.12.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.12.elf",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
       "last_update": "2026-12-28",
-      "version": "v14.0.14",
-      "category": "Networking & Servers",
-      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+      "version": "v2.0.12",
+      "category": "Files & Saves",
+      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc",
+      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
+    },
+    {
+      "id": "kraken-mount-v0.6.4",
+      "payload_id": "kraken-mount",
+      "name": "Kraken Mount (v0.6.4)",
+      "filename": "kraken-mount_v0.6.4.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.6.4.elf",
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+      "description": "Minimalist PS5 game mounter",
+      "last_update": "2026-12-27",
+      "version": "v0.6.4",
+      "category": "Games",
+      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
+      "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
     },
     {
       "id": "neoenabler-v0.8.1",
@@ -258,19 +288,19 @@
       "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
     },
     {
-      "id": "kraken-mount-v0.6.1",
-      "payload_id": "kraken-mount",
-      "name": "Kraken Mount (v0.6.1)",
-      "filename": "kraken-mount_v0.6.1.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.6.1.elf",
-      "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf",
-      "description": "Minimalist PS5 game mounter",
+      "id": "ps5-web-file-manager-v1.18",
+      "payload_id": "ps5-web-file-manager",
+      "name": "ps5-web-file-manager (v1.18)",
+      "filename": "ps5-web-file-manager_v1.18.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf",
+      "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
+      "description": "A file manager for PS5 with a web UI",
       "last_update": "2026-12-22",
-      "version": "v0.6.1",
-      "category": "Games",
-      "checksum": "7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c",
-      "icon_key": "5a91b614fa36351e6996ef5751db5b698579aaae3d9e2d4ebb74f79fe03690fa"
+      "version": "v1.18",
+      "category": "Files & Saves",
+      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
+      "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
       "id": "ps5-dump-forge-v0.7.1",
@@ -376,21 +406,6 @@
       "category": "System & Jailbreak",
       "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-    },
-    {
-      "id": "garlic-savemgr-v2.0.6",
-      "payload_id": "garlic-savemgr",
-      "name": "garlic-savemgr (v2.0.6)",
-      "filename": "garlic-savemgr_v2.0.6.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.6.elf",
-      "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
-      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "last_update": "2026-12-17",
-      "version": "v2.0.6",
-      "category": "Files & Saves",
-      "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
-      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
       "id": "kstuff-ng-v1.05",
@@ -601,21 +616,6 @@
       "category": "Monitoring & Debugging",
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
-    },
-    {
-      "id": "ps5-web-file-manager-v1.15",
-      "payload_id": "ps5-web-file-manager",
-      "name": "ps5-web-file-manager (v1.15)",
-      "filename": "ps5-web-file-manager_v1.15.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-web-file-manager_v1.15.elf",
-      "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
-      "description": "A file manager for PS5 with a web UI",
-      "last_update": "2026-11-26",
-      "version": "v1.15",
-      "category": "Files & Saves",
-      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
-      "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
       "id": "prefbar-v0.3.1",
