@@ -1214,5 +1214,13 @@
   "ps5upload_v14.0.12.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-30"
+  },
+  "ps5upload_v14.0.13.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-30"
+  },
+  "zftpd_1.7.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-30"
   }
 }
