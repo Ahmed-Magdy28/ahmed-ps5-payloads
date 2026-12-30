@@ -1210,5 +1210,9 @@
   "onionHEN_v1.0.0-beta7.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-29"
+  },
+  "ps5upload_v14.0.12.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-30"
   }
 }
