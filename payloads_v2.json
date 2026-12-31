@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k",
+      "filename": "kstuff-ng-p2k_v1.06-p2k.4.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-ng-p2k_v1.06-p2k.4.elf",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "asset_pattern": "^kstuff-ng-p2k.*\\.elf$",
+      "description": "Unified PS5 1.00-14.42 kstuff-ng-p2k build (FPKG, FSELF, Rest Mode, ASLR disabled on 1.00-14.42, early-access 14.xx fixes)",
+      "last_update": "2026-12-31",
+      "version": "v1.06-p2k.4",
+      "category": "System & Jailbreak",
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
+      "icon_key": "0db430020d06c4a20624ce8cfa20a69660c307f0216827a708805102be367d24"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v14.0.20.elf",
@@ -101,6 +116,21 @@
       "category": "Files & Saves",
       "checksum": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
       "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
+    },
+    {
+      "id": "kstuff-ng-14.xx",
+      "name": "kstuff-ng-14.xx",
+      "filename": "kstuff-ng-14.xx_v0.1.9.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.9.elf",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
+      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+      "asset_pattern": "^kstuff\\.elf$",
+      "description": "PS5 14.00-14.42 no-TF continuation of kstuff-ng (ElKerninoStuff: FPKG, FSELF, integrated rest-mode handling)",
+      "last_update": "2026-12-30",
+      "version": "v0.1.9",
+      "category": "System & Jailbreak",
+      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b",
+      "icon_key": "a076c9023006ab072ac7d9d11e8c4b951a50b0141592f820526f95e1b6c301d3"
     },
     {
       "id": "webkit-autoloader-installer",
@@ -241,6 +271,20 @@
       "category": "Games",
       "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "elnino-autoloader",
+      "filename": "elnino-autoloader_elnino-v1.0.7.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/elnino-autoloader_elnino-v1.0.7.elf",
+      "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
+      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "asset_pattern": "^eymenhuda-elninoautoloader\\.elf$",
+      "description": "Offline ElNino homescreen WebKit autoloader installer (FW 14.00-14.42)",
+      "last_update": "2026-12-27",
+      "version": "elnino-v1.0.7",
+      "category": "Loaders",
+      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
     },
     {
       "id": "prefbar",
@@ -427,21 +471,6 @@
       "category": "Games",
       "checksum": "9d0efb2f842ae820b378199269253a008cde8c303dd4494a15c9fc48ad9db489",
       "icon_key": "ab52d7d50f08caf2a18b0e8f001aa243ca4b81930a7576183fcb40491d9dac62"
-    },
-    {
-      "id": "ps5-mvfg",
-      "name": "ps5-mvfg",
-      "filename": "ps5-mvfg_v0.9.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-mvfg_v0.9.elf",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
-      "asset_pattern": "^auto-mvfg120\\.elf$",
-      "description": "Auto-launcher frame generation for PS5 & PS5 Pro (MOTION/LSFG/FSR3, up to 120 fps)",
-      "last_update": "2026-12-04",
-      "version": "v0.9",
-      "category": "Games",
-      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
-      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
       "id": "ps5save",
