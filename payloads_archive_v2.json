@@ -826,6 +826,21 @@
       "category": "Files & Saves",
       "checksum": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1",
       "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
+    },
+    {
+      "id": "nanodns-0.4",
+      "payload_id": "nanodns",
+      "name": "nanoDNS (0.4)",
+      "filename": "nanoDNS_0.4.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/nanoDNS_0.4.elf",
+      "source": "https://github.com/drakmor/nanoDNS/releases",
+      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
+      "description": "Local DNS proxy server",
+      "last_update": "2026-08-04",
+      "version": "0.4",
+      "category": "Networking & Servers",
+      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     }
   ]
 }
