@@ -14,11 +14,11 @@ https://raw.githubusercontent.com/Ahmed-Magdy28/ahmed-ps5-payloads/main/payloads
 
 | Payload | Version | Released | Category | Source | Download |
 | --- | --- | --- | --- | --- | --- |
+| **ps5upload (v14.0.20)** | `v14.0.20` | `2026-12-30` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.20.elf) |
 | **garlic-savemgr (v2.0.15)** | `v2.0.15` | `2026-12-30` | Files & Saves | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.15.elf) |
 | **ps5upload (v14.0.19)** | `v14.0.19` | `2026-12-30` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.19.elf) |
 | **ps5upload (v14.0.18)** | `v14.0.18` | `2026-12-30` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.18.elf) |
 | **NeoEnabler (v0.9.0)** | `v0.9.0` | `2026-12-29` | Games | [Source](https://github.com/gasb07/NeoEnabler/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/NeoEnabler_v0.9.0.elf) |
-| **ps5upload (v14.0.15)** | `v14.0.15` | `2026-12-29` | Networking & Servers | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.15.elf) |
 | **garlic-savemgr (v2.0.12)** | `v2.0.12` | `2026-12-28` | Files & Saves | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.12.elf) |
 | **Kraken Mount (v0.6.4)** | `v0.6.4` | `2026-12-27` | Games | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kraken-mount_v0.6.4.elf) |
 | **NeoEnabler (v0.8.1)** | `v0.8.1` | `2026-12-27` | Games | [Source](https://github.com/gasb07/NeoEnabler/releases) | [Download](https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/NeoEnabler_v0.8.1.elf) |

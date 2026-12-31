@@ -1242,5 +1242,13 @@
   "garlic-savemgr_v2.0.8.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-31"
+  },
+  "ps5-mvfg_v0.9.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-31"
+  },
+  "ps5upload_v14.0.15.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-31"
   }
 }
