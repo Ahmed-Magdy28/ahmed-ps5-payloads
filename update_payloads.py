@@ -152,6 +152,20 @@ def is_newer_version(current_version, remote_version, current_date=None, remote_
             return rem_padded > cur_padded
 
         if rem_stab != cur_stab:
+            # Handle post-release patch letter suffixes (e.g. "0.4" -> "0.4a")
+            # that collide with single-letter pre-release tokens ("a"/"b") when
+            # the remote release was published strictly after the current one.
+            if (
+                cur_stab == 0
+                and not cur_tokens
+                and len(rem_tokens) == 1
+                and rem_tokens[0][0] == 0
+                and rem_tokens[0][1] in ("a", "b")
+                and remote_date
+                and current_date
+                and remote_date > current_date
+            ):
+                return True
             return rem_stab > cur_stab
 
         if rem_tokens != cur_tokens:
