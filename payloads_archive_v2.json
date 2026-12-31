@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "garlic-savemgr-v2.0.15",
+      "payload_id": "garlic-savemgr",
+      "name": "garlic-savemgr (v2.0.15)",
+      "filename": "garlic-savemgr_v2.0.15.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.15.elf",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+      "last_update": "2026-12-30",
+      "version": "v2.0.15",
+      "category": "Files & Saves",
+      "checksum": "a08179a12313d8ef41c4fe9473946f164128d8ffd6297dbcb071569e42a3af01",
+      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
+    },
+    {
       "id": "ps5upload-v14.0.19",
       "payload_id": "ps5upload",
       "name": "ps5upload (v14.0.19)",
@@ -31,6 +46,21 @@
       "category": "Networking & Servers",
       "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "neoenabler-v0.9.0",
+      "payload_id": "neoenabler",
+      "name": "NeoEnabler (v0.9.0)",
+      "filename": "NeoEnabler_v0.9.0.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/NeoEnabler_v0.9.0.elf",
+      "source": "https://github.com/gasb07/NeoEnabler/releases",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
+      "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+      "last_update": "2026-12-29",
+      "version": "v0.9.0",
+      "category": "Games",
+      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
+      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
       "id": "ps5upload-v14.0.15",
@@ -348,21 +378,6 @@
       "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
-      "id": "garlic-savemgr-v2.0.8",
-      "payload_id": "garlic-savemgr",
-      "name": "garlic-savemgr (v2.0.8)",
-      "filename": "garlic-savemgr_v2.0.8.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.8.elf",
-      "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
-      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "last_update": "2026-12-19",
-      "version": "v2.0.8",
-      "category": "Files & Saves",
-      "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
-      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
-    },
-    {
       "id": "ps5-dump-forge-v0.7.0",
       "payload_id": "ps5-dump-forge",
       "name": "ps5-dump-forge (v0.7.0)",
@@ -586,6 +601,21 @@
       "category": "Utilities & Tools",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
+    },
+    {
+      "id": "ps5-disk-space-analyzer-v1.6.2",
+      "payload_id": "ps5-disk-space-analyzer",
+      "name": "Disk Space Analyzer (v1.6.2)",
+      "filename": "ps5-disk-space-analyzer_v1.6.2.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.2.elf",
+      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
+      "description": "Storage usage by folder, game and file; delete, move, export report",
+      "last_update": "2026-12-04",
+      "version": "v1.6.2",
+      "category": "Files & Saves",
+      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
+      "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
     },
     {
       "id": "kstuff-ng-v1.04",

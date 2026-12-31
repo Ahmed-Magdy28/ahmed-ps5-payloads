@@ -34,15 +34,15 @@
     {
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
-      "filename": "garlic-savemgr_v2.0.15.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.15.elf",
+      "filename": "garlic-savemgr_v2.0.16.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.16.elf",
       "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf",
       "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
       "last_update": "2026-12-30",
-      "version": "v2.0.15",
+      "version": "v2.0.16",
       "category": "Files & Saves",
-      "checksum": "a08179a12313d8ef41c4fe9473946f164128d8ffd6297dbcb071569e42a3af01",
+      "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -73,6 +73,34 @@
       "category": "Files & Saves",
       "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
+    },
+    {
+      "id": "neoenabler",
+      "name": "NeoEnabler",
+      "filename": "NeoEnabler_v0.9.1.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/NeoEnabler_v0.9.1.elf",
+      "source": "https://github.com/gasb07/NeoEnabler/releases",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
+      "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+      "last_update": "2026-12-30",
+      "version": "v0.9.1",
+      "category": "Games",
+      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
+      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
+    },
+    {
+      "id": "ps5-disk-space-analyzer",
+      "name": "Disk Space Analyzer",
+      "filename": "ps5-disk-space-analyzer_v1.7.0.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.7.0.elf",
+      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.7.0/disk-space-analyzer-v1.7.0.elf",
+      "description": "Storage usage by folder, game and file; delete, move, export report",
+      "last_update": "2026-12-30",
+      "version": "v1.7.0",
+      "category": "Files & Saves",
+      "checksum": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
+      "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
     },
     {
       "id": "webkit-autoloader-installer",
@@ -115,20 +143,6 @@
       "category": "Utilities & Tools",
       "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
-    },
-    {
-      "id": "neoenabler",
-      "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.9.0.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/NeoEnabler_v0.9.0.elf",
-      "source": "https://github.com/gasb07/NeoEnabler/releases",
-      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
-      "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "last_update": "2026-12-29",
-      "version": "v0.9.0",
-      "category": "Games",
-      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
-      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
       "id": "ps4mount",
@@ -413,20 +427,6 @@
       "category": "Games",
       "checksum": "9d0efb2f842ae820b378199269253a008cde8c303dd4494a15c9fc48ad9db489",
       "icon_key": "ab52d7d50f08caf2a18b0e8f001aa243ca4b81930a7576183fcb40491d9dac62"
-    },
-    {
-      "id": "ps5-disk-space-analyzer",
-      "name": "Disk Space Analyzer",
-      "filename": "ps5-disk-space-analyzer_v1.6.2.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.2.elf",
-      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
-      "description": "Storage usage by folder, game and file; delete, move, export report",
-      "last_update": "2026-12-04",
-      "version": "v1.6.2",
-      "category": "Files & Saves",
-      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
-      "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
     },
     {
       "id": "ps5-mvfg",

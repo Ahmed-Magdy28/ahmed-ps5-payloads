@@ -1238,5 +1238,9 @@
   "ps5upload_v14.0.14.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-30"
+  },
+  "garlic-savemgr_v2.0.8.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-31"
   }
 }
