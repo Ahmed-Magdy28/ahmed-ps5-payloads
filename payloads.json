@@ -27,6 +27,32 @@
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
   },
   {
+    "name": "elnino-autoloader",
+    "filename": "elnino-autoloader_elnino-v1.0.8.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/elnino-autoloader_elnino-v1.0.8.elf",
+    "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
+    "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf",
+    "asset_pattern": "^eymenhuda-elninoautoloader\\.elf$",
+    "description": "Offline ElNino homescreen WebKit autoloader installer (FW 14.00-14.42)",
+    "last_update": "2026-12-31",
+    "version": "elnino-v1.0.8",
+    "category": "Loaders",
+    "checksum": "040af33f27016ddb3806b93dc70aaa7d64ff3d4b1d8e77122a06902c3e5ff157"
+  },
+  {
+    "name": "etaHEN",
+    "filename": "etaHEN_3.0B.elf",
+    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/etaHEN_3.0B.elf",
+    "source": "https://github.com/etaHEN/etaHEN/releases",
+    "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
+    "description": "AIO HEN payload",
+    "last_update": "2026-12-31",
+    "version": "3.0B",
+    "category": "System & Jailbreak",
+    "checksum": "d8c353aadf78469b0cd1f7d77423b1c4922d971e3a64fdb8327be6777334b6e1",
+    "icon_key": "6f211e808fe2ea7408186264fe3c7afe5f0d69b236bcb7d697f2ca48a8ddebcd"
+  },
+  {
     "name": "zftpd",
     "filename": "zftpd_v1.9.0.elf",
     "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/zftpd_v1.9.0.elf",
@@ -249,19 +275,6 @@
     "category": "Games",
     "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
     "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
-  },
-  {
-    "name": "elnino-autoloader",
-    "filename": "elnino-autoloader_elnino-v1.0.7.elf",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/elnino-autoloader_elnino-v1.0.7.elf",
-    "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
-    "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
-    "asset_pattern": "^eymenhuda-elninoautoloader\\.elf$",
-    "description": "Offline ElNino homescreen WebKit autoloader installer (FW 14.00-14.42)",
-    "last_update": "2026-12-27",
-    "version": "elnino-v1.0.7",
-    "category": "Loaders",
-    "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
   },
   {
     "name": "PrefBar",
@@ -671,18 +684,5 @@
     "category": "Games",
     "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
     "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
-  },
-  {
-    "name": "etaHEN",
-    "filename": "etaHEN_2.5B.bin",
-    "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/etaHEN_2.5B.bin",
-    "source": "https://github.com/etaHEN/etaHEN/releases",
-    "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
-    "description": "AIO HEN payload",
-    "last_update": "2025-12-25",
-    "version": "2.5B",
-    "category": "System & Jailbreak",
-    "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
-    "icon_key": "6f211e808fe2ea7408186264fe3c7afe5f0d69b236bcb7d697f2ca48a8ddebcd"
   }
 ]

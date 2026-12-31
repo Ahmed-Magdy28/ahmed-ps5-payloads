@@ -93,6 +93,20 @@
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
+      "id": "elnino-autoloader-elnino-v1.0.7",
+      "payload_id": "elnino-autoloader",
+      "name": "elnino-autoloader (elnino-v1.0.7)",
+      "filename": "elnino-autoloader_elnino-v1.0.7.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/elnino-autoloader_elnino-v1.0.7.elf",
+      "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
+      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "description": "Offline ElNino homescreen WebKit autoloader installer (FW 14.00-14.42)",
+      "last_update": "2026-12-27",
+      "version": "elnino-v1.0.7",
+      "category": "Loaders",
+      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
+    },
+    {
       "id": "kraken-mount-v0.6.4",
       "payload_id": "kraken-mount",
       "name": "Kraken Mount (v0.6.4)",
@@ -841,6 +855,21 @@
       "category": "Networking & Servers",
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
+    },
+    {
+      "id": "etahen-2.5b",
+      "payload_id": "etahen",
+      "name": "etaHEN (2.5B)",
+      "filename": "etaHEN_2.5B.bin",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/etaHEN_2.5B.bin",
+      "source": "https://github.com/etaHEN/etaHEN/releases",
+      "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
+      "description": "AIO HEN payload",
+      "last_update": "2025-12-25",
+      "version": "2.5B",
+      "category": "System & Jailbreak",
+      "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
+      "icon_key": "6f211e808fe2ea7408186264fe3c7afe5f0d69b236bcb7d697f2ca48a8ddebcd"
     }
   ]
 }
