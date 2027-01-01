@@ -3,6 +3,51 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload-v14.0.21",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v14.0.21)",
+      "filename": "ps5upload_v14.0.21.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.21.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-31",
+      "version": "v14.0.21",
+      "category": "Networking & Servers",
+      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "kstuff-ng-14.xx-v0.1.9",
+      "payload_id": "kstuff-ng-14.xx",
+      "name": "kstuff-ng-14.xx (v0.1.9)",
+      "filename": "kstuff-ng-14.xx_v0.1.9.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.9.elf",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
+      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+      "description": "PS5 14.00-14.42 no-TF continuation of kstuff-ng (ElKerninoStuff: FPKG, FSELF, integrated rest-mode handling)",
+      "last_update": "2026-12-30",
+      "version": "v0.1.9",
+      "category": "System & Jailbreak",
+      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b",
+      "icon_key": "a076c9023006ab072ac7d9d11e8c4b951a50b0141592f820526f95e1b6c301d3"
+    },
+    {
+      "id": "garlic-savemgr-v2.0.16",
+      "payload_id": "garlic-savemgr",
+      "name": "garlic-savemgr (v2.0.16)",
+      "filename": "garlic-savemgr_v2.0.16.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.16.elf",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+      "last_update": "2026-12-30",
+      "version": "v2.0.16",
+      "category": "Files & Saves",
+      "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
+      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
+    },
+    {
       "id": "ps5upload-v14.0.20",
       "payload_id": "ps5upload",
       "name": "ps5upload (v14.0.20)",
@@ -45,21 +90,6 @@
       "version": "v14.0.19",
       "category": "Networking & Servers",
       "checksum": "154a8affe006526d4b8ecfbfee31b4ab8e5030c3c8257ba7a1cf07b70de99fd7",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "ps5upload-v14.0.18",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v14.0.18)",
-      "filename": "ps5upload_v14.0.18.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.18.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-30",
-      "version": "v14.0.18",
-      "category": "Networking & Servers",
-      "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -180,21 +210,6 @@
       "category": "Networking & Servers",
       "checksum": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3",
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
-      "id": "garlic-savemgr-v2.0.8-sdk-src",
-      "payload_id": "garlic-savemgr",
-      "name": "garlic-savemgr (v2.0.8-sdk-src)",
-      "filename": "garlic-savemgr_v2.0.8-sdk-src.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.8-sdk-src.elf",
-      "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
-      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "last_update": "2026-12-25",
-      "version": "v2.0.8-sdk-src",
-      "category": "Files & Saves",
-      "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
-      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
       "id": "ps5debug-ng-1.3.4",
