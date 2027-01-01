@@ -1258,5 +1258,17 @@
   "ps5upload_v14.0.18.elf": {
     "download_count": 1,
     "deleted_at": "2027-01-01"
+  },
+  "garlic-savemgr_v2.0.12.elf": {
+    "download_count": 1,
+    "deleted_at": "2027-01-01"
+  },
+  "NeoEnabler_v0.8.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2027-01-01"
+  },
+  "ps5upload_v14.0.19.elf": {
+    "download_count": 1,
+    "deleted_at": "2027-01-01"
   }
 }

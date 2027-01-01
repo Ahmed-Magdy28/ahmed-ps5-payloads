@@ -3,6 +3,51 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "garlic-savemgr-v2.0.17",
+      "payload_id": "garlic-savemgr",
+      "name": "garlic-savemgr (v2.0.17)",
+      "filename": "garlic-savemgr_v2.0.17.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.17.elf",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.17/garlic-savemgr.elf",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+      "last_update": "2026-12-31",
+      "version": "v2.0.17",
+      "category": "Files & Saves",
+      "checksum": "7e30dc2a5f830c141bf7588f6815f8755c2503c168299946e511ec7f4e7c46a1",
+      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
+    },
+    {
+      "id": "ps5upload-v14.0.22",
+      "payload_id": "ps5upload",
+      "name": "ps5upload (v14.0.22)",
+      "filename": "ps5upload_v14.0.22.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.22.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "last_update": "2026-12-31",
+      "version": "v14.0.22",
+      "category": "Networking & Servers",
+      "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "kstuff-ng-p2k-v1.06-p2k.4",
+      "payload_id": "kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k (v1.06-p2k.4)",
+      "filename": "kstuff-ng-p2k_v1.06-p2k.4.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/kstuff-ng-p2k_v1.06-p2k.4.elf",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "description": "Unified PS5 1.00-14.42 kstuff-ng-p2k build (FPKG, FSELF, Rest Mode, ASLR disabled on 1.00-14.42, early-access 14.xx fixes)",
+      "last_update": "2026-12-31",
+      "version": "v1.06-p2k.4",
+      "category": "System & Jailbreak",
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
+      "icon_key": "0db430020d06c4a20624ce8cfa20a69660c307f0216827a708805102be367d24"
+    },
+    {
       "id": "ps5upload-v14.0.21",
       "payload_id": "ps5upload",
       "name": "ps5upload (v14.0.21)",
@@ -16,6 +61,21 @@
       "category": "Networking & Servers",
       "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "neoenabler-v0.9.1",
+      "payload_id": "neoenabler",
+      "name": "NeoEnabler (v0.9.1)",
+      "filename": "NeoEnabler_v0.9.1.elf",
+      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/NeoEnabler_v0.9.1.elf",
+      "source": "https://github.com/gasb07/NeoEnabler/releases",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
+      "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+      "last_update": "2026-12-30",
+      "version": "v0.9.1",
+      "category": "Games",
+      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
+      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
       "id": "kstuff-ng-14.xx-v0.1.9",
@@ -78,21 +138,6 @@
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
-      "id": "ps5upload-v14.0.19",
-      "payload_id": "ps5upload",
-      "name": "ps5upload (v14.0.19)",
-      "filename": "ps5upload_v14.0.19.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/ps5upload_v14.0.19.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.19/ps5upload-14.0.19.elf",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-30",
-      "version": "v14.0.19",
-      "category": "Networking & Servers",
-      "checksum": "154a8affe006526d4b8ecfbfee31b4ab8e5030c3c8257ba7a1cf07b70de99fd7",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
       "id": "neoenabler-v0.9.0",
       "payload_id": "neoenabler",
       "name": "NeoEnabler (v0.9.0)",
@@ -106,21 +151,6 @@
       "category": "Games",
       "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
-    },
-    {
-      "id": "garlic-savemgr-v2.0.12",
-      "payload_id": "garlic-savemgr",
-      "name": "garlic-savemgr (v2.0.12)",
-      "filename": "garlic-savemgr_v2.0.12.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/garlic-savemgr_v2.0.12.elf",
-      "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
-      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "last_update": "2026-12-28",
-      "version": "v2.0.12",
-      "category": "Files & Saves",
-      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc",
-      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
       "id": "elnino-autoloader-elnino-v1.0.7",
@@ -555,21 +585,6 @@
       "category": "System & Jailbreak",
       "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
       "icon_key": "3636610c587fee361409385c07e1e0697d8700db60b865e67482875eacc191ab"
-    },
-    {
-      "id": "neoenabler-v0.8.0",
-      "payload_id": "neoenabler",
-      "name": "NeoEnabler (v0.8.0)",
-      "filename": "NeoEnabler_v0.8.0.elf",
-      "url": "https://github.com/Ahmed-Magdy28/ahmed-ps5-payloads/releases/download/payloads-mirror/NeoEnabler_v0.8.0.elf",
-      "source": "https://github.com/gasb07/NeoEnabler/releases",
-      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf",
-      "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "last_update": "2026-12-08",
-      "version": "v0.8.0",
-      "category": "Games",
-      "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
-      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
       "id": "nexhen-v1.00",
